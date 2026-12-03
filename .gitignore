@@ -1,0 +1,41 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Aa]rtifacts/
+TestResults/
+
+# Visual Studio and user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Tooling and temporary files
+.idea/
+.vscode/
+*.tmp
+*.temp
+*.log
+logs/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local datasets and training outputs
+dataset/train/
+dataset/validation/
+dataset/test/
+dataset/raw/
+dataset/processed/
+models/*.zip
+models/*.onnx
+models/checkpoints/
+training-artifacts/
+
+# Keep directory documentation
+!dataset/README.md
+!models/README.md
