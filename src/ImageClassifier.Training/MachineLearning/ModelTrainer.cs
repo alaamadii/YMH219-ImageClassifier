@@ -27,7 +27,8 @@ public sealed class ModelTrainer
         var mlContext = new MLContext(options.Seed);
         mlContext.Log += (_, message) =>
         {
-            Console.WriteLine($"[{message.Kind}] {message.Message}");
+            if (!string.Equals(message.Kind.ToString(), "Trace", StringComparison.Ordinal))
+                Console.WriteLine($"[{message.Kind}] {message.Message}");
         };
         var trainingData = mlContext.Data.LoadFromEnumerable(trainingRows);
         var validationData = mlContext.Data.LoadFromEnumerable(validationRows);

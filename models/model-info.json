@@ -1,0 +1,182 @@
+{
+  "modelVersion": "1.0.0",
+  "createdAtUtc": "2026-12-04T15:34:24.482509+00:00",
+  "modelFile": "classifier.zip",
+  "sha256": "95D20E26A63330E169BF07C813CDA25CCD57CC19B1ABFB0FADC18D022DEA7022",
+  "sizeBytes": 22772136,
+  "framework": ".NET 10.0",
+  "mlNetVersion": "6.0.0",
+  "mlNetVisionVersion": "6.0.0",
+  "tensorFlowRuntimeVersion": "2.10.0",
+  "architecture": "MobilenetV2",
+  "epochs": 10,
+  "batchSize": 10,
+  "learningRate": 0.01,
+  "seed": 219,
+  "dataset": "TrashNet (resized)",
+  "datasetSource": "https://huggingface.co/datasets/garythung/trashnet",
+  "datasetLicense": "MIT",
+  "categories": [
+    "Plastic",
+    "Paper",
+    "Glass",
+    "Metal"
+  ],
+  "trainingCounts": {
+    "Plastic": 70,
+    "Paper": 70,
+    "Glass": 70,
+    "Metal": 70
+  },
+  "validationCounts": {
+    "Plastic": 15,
+    "Paper": 15,
+    "Glass": 15,
+    "Metal": 15
+  },
+  "testCounts": {
+    "Plastic": 15,
+    "Paper": 15,
+    "Glass": 15,
+    "Metal": 15
+  },
+  "trainingSamples": 280,
+  "validationSamples": 60,
+  "testSamples": 60,
+  "trainingDurationSeconds": 9.282738,
+  "evaluationDurationSeconds": 2.7017256,
+  "approximateInferenceMilliseconds": 19.841659999999997,
+  "testEvaluation": {
+    "evaluatedAtUtc": "2026-12-04T15:34:23.5562045+00:00",
+    "split": "test",
+    "sampleCount": 60,
+    "microAccuracy": 0.85,
+    "macroAccuracy": 0.8500000000000001,
+    "logLoss": 0.4326615398181594,
+    "logLossReduction": 0.6879006710604793,
+    "perClass": [
+      {
+        "label": "Plastic",
+        "support": 15,
+        "truePositive": 14,
+        "falsePositive": 6,
+        "falseNegative": 1,
+        "precision": 0.7,
+        "recall": 0.9333333333333333,
+        "f1Score": 0.8
+      },
+      {
+        "label": "Paper",
+        "support": 15,
+        "truePositive": 14,
+        "falsePositive": 1,
+        "falseNegative": 1,
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1Score": 0.9333333333333333
+      },
+      {
+        "label": "Glass",
+        "support": 15,
+        "truePositive": 12,
+        "falsePositive": 2,
+        "falseNegative": 3,
+        "precision": 0.8571428571428571,
+        "recall": 0.8,
+        "f1Score": 0.8275862068965518
+      },
+      {
+        "label": "Metal",
+        "support": 15,
+        "truePositive": 11,
+        "falsePositive": 0,
+        "falseNegative": 4,
+        "precision": 1,
+        "recall": 0.7333333333333333,
+        "f1Score": 0.846153846153846
+      }
+    ],
+    "confusionMatrix": [
+      {
+        "actual": "Plastic",
+        "predicted": "Plastic",
+        "count": 14
+      },
+      {
+        "actual": "Plastic",
+        "predicted": "Paper",
+        "count": 1
+      },
+      {
+        "actual": "Plastic",
+        "predicted": "Glass",
+        "count": 0
+      },
+      {
+        "actual": "Plastic",
+        "predicted": "Metal",
+        "count": 0
+      },
+      {
+        "actual": "Paper",
+        "predicted": "Plastic",
+        "count": 1
+      },
+      {
+        "actual": "Paper",
+        "predicted": "Paper",
+        "count": 14
+      },
+      {
+        "actual": "Paper",
+        "predicted": "Glass",
+        "count": 0
+      },
+      {
+        "actual": "Paper",
+        "predicted": "Metal",
+        "count": 0
+      },
+      {
+        "actual": "Glass",
+        "predicted": "Plastic",
+        "count": 3
+      },
+      {
+        "actual": "Glass",
+        "predicted": "Paper",
+        "count": 0
+      },
+      {
+        "actual": "Glass",
+        "predicted": "Glass",
+        "count": 12
+      },
+      {
+        "actual": "Glass",
+        "predicted": "Metal",
+        "count": 0
+      },
+      {
+        "actual": "Metal",
+        "predicted": "Plastic",
+        "count": 2
+      },
+      {
+        "actual": "Metal",
+        "predicted": "Paper",
+        "count": 0
+      },
+      {
+        "actual": "Metal",
+        "predicted": "Glass",
+        "count": 2
+      },
+      {
+        "actual": "Metal",
+        "predicted": "Metal",
+        "count": 11
+      }
+    ]
+  }
+}
