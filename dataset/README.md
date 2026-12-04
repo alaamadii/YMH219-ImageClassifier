@@ -1,6 +1,6 @@
 # Dataset
 
-Nihai veri seti Phase 1 sırasında seçilmemiştir ve bu repository'ye veri görüntüsü indirilmemiştir.
+Phase 2 için MIT lisanslı TrashNet seçilmiştir. Raw görüntüler repository'ye eklenmez; seçimin tekrar üretilebilmesi için `manifest.json` izlenir. Kaynak, checksum, sayılar ve komutlar için [docs/DATASET.md](../docs/DATASET.md) dosyasına bakın.
 
 ## Seçim ölçütleri
 

@@ -2,7 +2,7 @@
 
 YMH 219 Nesne Tabanlı Programlama dersi için C#, Windows Forms ve ML.NET ile geliştirilen eğitim amaçlı görüntü sınıflandırma projesidir. Proje kararı olarak uygulama; `Plastic`, `Paper`, `Glass` ve `Metal` sınıflarını hedefleyen bir **Smart Waste Image Classifier** olacaktır.
 
-> Durum: Phase 1 temel proje yapısı hazırlanmıştır. Veri seti seçimi, model eğitimi, tahmin servisi ve son kullanıcı arayüzü henüz uygulanmamıştır.
+> Durum: Phase 2 tamamlandı: TrashNet hazırlama pipeline'ı, gerçek ML.NET training/evaluation ve doğrulanmış `models/classifier.zip` hazırdır. Windows Forms prediction integration ve son kullanıcı arayüzü henüz uygulanmamıştır.
 
 ## Teknolojiler ve NuGet paketleri
 
@@ -10,11 +10,12 @@ YMH 219 Nesne Tabanlı Programlama dersi için C#, Windows Forms ve ML.NET ile g
 - Windows Forms
 - ML.NET 6.0.0
   - Phase 1 referansı: `Microsoft.ML` 6.0.0
-  - Phase 2 için doğrulanan adaylar: `Microsoft.ML.Vision` 6.0.0 ve `Microsoft.ML.ImageAnalytics` 6.0.0
+  - Training: `Microsoft.ML.Vision` 6.0.0
+  - CPU runtime: `SciSharp.TensorFlow.Redist` 2.10.0 ve `TensorFlow.NET` 0.100.2
 - xUnit
 - Visual Studio 2022 veya üzeri; geliştirme ortamında Visual Studio Community 2026 kullanılmıştır
 
-Kullanılan paket sürümü proje dosyasında sabitlenmiştir. Vision ve ImageAnalytics referansları, Phase 2'de gerçek training pipeline ve TensorFlow runtime seçimi doğrulandıktan sonra eklenecektir. ML.NET 6 paketleri `.NET Standard 2.0` hedeflediğinden `.NET 10` tarafından kullanılabilir. Bu makinede yalnızca .NET SDK `10.0.402` kurulu olduğu ve Windows Forms şablonu doğrulandığı için Phase 1 hedefi olarak .NET 10 seçilmiştir.
+Kullanılan paket sürümleri proje dosyalarında sabitlenmiştir. `Microsoft.ML.ImageAnalytics` 6.0.0 uyumlu olmakla birlikte uygulanan byte-array pipeline için gerekli olmadığından eklenmemiştir. ML.NET 6 paketleri `.NET Standard 2.0` hedeflediğinden `.NET 10` tarafından kullanılabilir.
 
 ## Kurulum
 
@@ -42,6 +43,15 @@ dotnet test --configuration Release
 
 Phase 1 uygulaması yalnızca derlenebilir Windows Forms iskeletidir; henüz gerçek sınıflandırma yapmaz.
 
+Training araçları için temel komutlar:
+
+```powershell
+dotnet run --project src/ImageClassifier.Training -- runtime-smoke
+dotnet run --project src/ImageClassifier.Training -- prepare --dataset dataset/raw/trashnet/dataset-resized
+dotnet run --project src/ImageClassifier.Training -- train --dataset dataset/raw/trashnet/dataset-resized
+dotnet run --project src/ImageClassifier.Training -- evaluate --model models/classifier.zip --dataset dataset/raw/trashnet/dataset-resized
+```
+
 ## Temel özellikler
 
 Planlanan zorunlu özellikler:
@@ -67,7 +77,7 @@ Bu özellikler Phase 1 kapsamında tamamlanmış kabul edilmez.
 
 ## Veri seti bilgisi
 
-Nihai veri seti henüz seçilmemiştir. Kaynak, lisans, sınıf dağılımı ve train/validation/test ayrımı seçimden sonra gerçek değerlerle belgelenecektir. Seçim ölçütleri için [dataset/README.md](dataset/README.md) dosyasına bakın.
+MIT lisanslı TrashNet seçilmiştir. Dört hedef sınıftan dengeli 400 görüntü kullanılır: sınıf başına 70 train, 15 validation ve 15 test. Raw görüntüler Git'e eklenmez; yeniden üretilebilir manifest repository'de tutulur. Ayrıntılar için [docs/DATASET.md](docs/DATASET.md) dosyasına bakın.
 
 ## Eğitim ortamı
 
@@ -82,11 +92,11 @@ Gerçek eğitim süresi, kullanılan işlemci, bellek, model mimarisi ve metrikl
 
 ## Bilinen sınırlamalar ve geliştirme notları
 
-- Veri seti ve lisansı henüz kesinleşmedi.
-- Model henüz eğitilmedi; doğruluk veya performans sonucu yok.
+- TrashNet kontrollü arka plan görüntülerinden oluştuğu için gerçek yaşam görüntülerinde domain shift beklenir.
 - Son Windows Forms arayüzü henüz tasarlanmadı.
 - GPU eğitimi seçilmedi. Algılanan GPU 4 GB VRAM'e sahip ve CUDA Toolkit kurulu değil.
-- ML.NET Image Classification trainer için gereken TensorFlow native runtime paketi, eğitim yaklaşımı kesinleştirildikten sonra ayrıca doğrulanacaktır.
+- Windows Forms model entegrasyonu Phase 3'e bırakılmıştır.
+- Gerçek test sonucu: Micro Accuracy 0,85; Macro Accuracy 0,85; Log Loss 0,4327. Ayrıntılar `docs/MODEL_EVALUATION.md` içindedir.
 
 ## Öğrenci bilgileri
 
@@ -97,5 +107,8 @@ Gerçek eğitim süresi, kullanılan işlemci, bellek, model mimarisi ve metrikl
 
 - [Gereksinimler](docs/REQUIREMENTS.md)
 - [Mimari](docs/ARCHITECTURE.md)
+- [Veri seti](docs/DATASET.md)
+- [Model eğitimi](docs/MODEL_TRAINING.md)
+- [Model değerlendirmesi](docs/MODEL_EVALUATION.md)
 - [Geliştirme planı](docs/DEVELOPMENT_PLAN.md)
 - [Teslim kontrol listesi](docs/SUBMISSION_CHECKLIST.md)
