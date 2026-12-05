@@ -15,14 +15,14 @@ Son teslim tarihi: **6 Aralık 2026**.
 
 ## Phase 2 — Dataset and Training Pipeline
 
-- Lisansı açık, dört sınıfı destekleyen veri setini seç
-- Bozuk ve yinelenen dosyaları tespit et
-- Sınıf dağılımını gerçek sayılarla kaydet
-- Train/validation/test ayrımını veri sızıntısı olmadan hazırla
-- TensorFlow CPU runtime gereksinimini ve sürümünü doğrula
-- ML.NET kod tabanlı eğitim pipeline'ını uygula
-- Modeli yalnızca ayrılmış test verisiyle değerlendir
-- Model ve gerçek metrikleri kaydet
+- [x] Lisansı açık, dört sınıfı destekleyen TrashNet veri setini seç
+- [x] Bozuk ve yinelenen dosyaları tespit et
+- [x] Sınıf dağılımını gerçek sayılarla kaydet
+- [x] Train/validation/test ayrımını veri sızıntısı olmadan hazırla
+- [x] TensorFlow CPU runtime gereksinimini ve sürümünü doğrula
+- [x] ML.NET kod tabanlı eğitim pipeline'ını uygula
+- [x] Modeli yalnızca ayrılmış test verisiyle değerlendir
+- [x] Model ve gerçek metrikleri kaydet
 
 ## Phase 3 — Core Application
 

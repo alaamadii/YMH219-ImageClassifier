@@ -16,10 +16,10 @@ Bir madde yalnızca uygulanıp doğrulandıktan sonra işaretlenir.
 
 ## Model ve temel uygulama
 
-- [ ] Lisans bilgisi belgelenmiş etiketli veri seti seçildi
-- [ ] En az iki kategorili gerçek ML.NET modeli eğitildi
-- [ ] Eğitim ve test verileri ayrıldı
-- [ ] Eğitilmiş model uygulamayla erişilebilir
+- [x] Lisans bilgisi belgelenmiş etiketli veri seti seçildi
+- [x] Dört kategorili gerçek ML.NET modeli eğitildi
+- [x] Eğitim ve test verileri ayrıldı
+- [x] Eğitilmiş model repository'de erişilebilir (`models/classifier.zip`)
 - [ ] Kullanıcı görüntü seçebiliyor
 - [ ] Görüntü `PictureBox` içinde gösteriliyor
 - [ ] Tahmin edilen etiket gösteriliyor
@@ -31,9 +31,9 @@ Bir madde yalnızca uygulanıp doğrulandıktan sonra işaretlenir.
 
 - [ ] README bütün resmi başlıkları tamamlıyor
 - [ ] En az iki gerçek ekran görüntüsü eklendi
-- [ ] Dataset kaynağı, lisansı ve kategori sayısı belgelendi
-- [ ] CPU/GPU ve eğitim ortamı gerçek bilgilerle belgelendi
-- [ ] Gerçek model metrikleri belgelendi
+- [x] Dataset kaynağı, lisansı ve kategori sayısı belgelendi
+- [x] CPU/GPU ve eğitim ortamı gerçek bilgilerle belgelendi
+- [x] Gerçek model metrikleri belgelendi
 - [ ] Öğrenci adı ve numarası dolduruldu
 - [ ] Commit geçmişi gerçek geliştirme sürecini gösteriyor
 - [ ] Proje farklı bir bilgisayarda denendi

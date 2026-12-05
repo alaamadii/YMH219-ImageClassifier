@@ -35,7 +35,11 @@ models/*.zip
 models/*.onnx
 models/checkpoints/
 training-artifacts/
+.downloads/
+.packages-cache/
 
 # Keep directory documentation
 !dataset/README.md
 !models/README.md
+!models/classifier.zip
+!models/model-info.json

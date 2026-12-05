@@ -1,0 +1,2410 @@
+{
+  "datasetName": "TrashNet (resized)",
+  "sourceUrl": "https://huggingface.co/datasets/garythung/trashnet",
+  "license": "MIT",
+  "createdAtUtc": "2026-12-04T15:15:09.9100474+00:00",
+  "seed": 219,
+  "maxPerCategory": 100,
+  "entries": [
+    {
+      "relativePath": "plastic/plastic106.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "34B4D88C722B12483F73E1FF39947BD464E2CE8A0EAEB1E7C0971DEA6BB3893C"
+    },
+    {
+      "relativePath": "plastic/plastic107.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "4F8D3355D35F5DB081EF90641B4D31FBB283C4DD5003E764AC71EB977FDDF502"
+    },
+    {
+      "relativePath": "plastic/plastic127.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "BCCE89202C141CE13A6F4BC83BAC9FDBE3D703B93CF55B96E5E9B76523D3BCD7"
+    },
+    {
+      "relativePath": "plastic/plastic148.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "DAEEBC24A8EBCBFDC7B1C383C6D745A188EAD378D37DB005F532A0FDD8C8D38A"
+    },
+    {
+      "relativePath": "plastic/plastic155.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "8A6621CCF8739D86B2B724BBD4034D0E0D6CB6BC769B60619C995785200489EC"
+    },
+    {
+      "relativePath": "plastic/plastic160.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "393C105A4F5BB2EB904F6B2E4BD9DA533FC7ADE97DF1F3C79D8E51DA9C2B9D14"
+    },
+    {
+      "relativePath": "plastic/plastic163.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "89639EC1D3248A9846E4BC2B943826FDC0E26200BDA8196BD0B5D81FBB9CAC0D"
+    },
+    {
+      "relativePath": "plastic/plastic164.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "043B7646FDAC3E6AF282AE292B74A8CCA39E8D5EDC36B004046CF348689644DA"
+    },
+    {
+      "relativePath": "plastic/plastic190.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "A958771CAB8ECB665A768A1B9E1605F289F4BEAB74938D1255AC3E04FE77CF14"
+    },
+    {
+      "relativePath": "plastic/plastic198.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "FCF9E895001A17B7C76F70B6E9AA3E96628405F8AAA1C51FC7F318D305393AEF"
+    },
+    {
+      "relativePath": "plastic/plastic206.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "7E8D8CA65E56E0EB598928C026907BD54109AC5533A6B8CE3771664C4212EA28"
+    },
+    {
+      "relativePath": "plastic/plastic212.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "F1B4123293E14703463B22DD12F2FF8840AE59B2EDCCAC42F02D8635CB5922FD"
+    },
+    {
+      "relativePath": "plastic/plastic214.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "94EF473A8DDE0A7EEC8F1E2C6D9301DA37A04757F8A000CE8A662E3565F25755"
+    },
+    {
+      "relativePath": "plastic/plastic215.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "A3858F8EEB36BEFA8C708C87E52BDB7BC9BDD20B73A4375FE6A856CA23CE6262"
+    },
+    {
+      "relativePath": "plastic/plastic222.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "AAE0D683F6E9B3272B7945A1F4F095E65919DF7056D7D6756D174A407A68FC19"
+    },
+    {
+      "relativePath": "plastic/plastic223.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "C9D48E78BC73CB71DEB8ABDE8B5F52C69A65E19C00BA30F622D7E255224F4A86"
+    },
+    {
+      "relativePath": "plastic/plastic224.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "1BD51773840A0C85BA787D7A486EDC9CCEF32E782B31760C3D5324AC39042DE8"
+    },
+    {
+      "relativePath": "plastic/plastic225.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "41B6B1BA77E63F97AD6F3D74272BBF00ADDD0D15B2120E3A7187860DE3D1DCAA"
+    },
+    {
+      "relativePath": "plastic/plastic226.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "CEB4D3B5DF9F6FAC3CB972AC7A7ABF9848791CCBCB7AF21734554B3965B98509"
+    },
+    {
+      "relativePath": "plastic/plastic227.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "AAB36D5A8153CDF5533467FFFDB0FA843ED0DB87F46BBD19F0F634EB2FDE11FC"
+    },
+    {
+      "relativePath": "plastic/plastic236.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "4396B640336B9DF28C71D007065045E2D56DD83BB6CD6BBACCB1F43F22DF3CFC"
+    },
+    {
+      "relativePath": "plastic/plastic238.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "32883143E21CC8E56415A794B74D1E4770BB8F1A44710D17AB4B59B626221B79"
+    },
+    {
+      "relativePath": "plastic/plastic239.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "F43FB84C64704B4CCD3117A763F018C3D1698E4DC4A50E6B362476FE14E93049"
+    },
+    {
+      "relativePath": "plastic/plastic248.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "5B801D74EA215A2DA8893AD5359DFF20CE6397F41C1B00726A357E935BB77D2A"
+    },
+    {
+      "relativePath": "plastic/plastic25.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "85F8F176FD9B9ABD4FC5291679DEAECB6E09D45192B4A9832F8188C28A2F635B"
+    },
+    {
+      "relativePath": "plastic/plastic254.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "A42DE206A88426C033AB5C2482A5AC7EC3E81CE1695FB8B7E4F08739F1F9F313"
+    },
+    {
+      "relativePath": "plastic/plastic260.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "4763161EB2F6DB915CD378A3C8B1E407D240030D4B1F924007853BDCCF3352A1"
+    },
+    {
+      "relativePath": "plastic/plastic270.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "F3653CB5116826633F695145EB1A4AF66156E0B27ECE17A17304831FE06A5361"
+    },
+    {
+      "relativePath": "plastic/plastic278.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "F1B3E3BDC6089B2ED10B06A22187BD5CCFF3B552F8489C5D401E1853965FFA9F"
+    },
+    {
+      "relativePath": "plastic/plastic281.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "02AC4F6EA8C3BB88022AE62C041F10ABA417A89B9BFF40882D5B906267B2132D"
+    },
+    {
+      "relativePath": "plastic/plastic282.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "0FD8314480E6B635F86CA6D27360B5BF5EB7A1A211B7216BFC5271164BAF1801"
+    },
+    {
+      "relativePath": "plastic/plastic286.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "E78E85656429571B165F2034AAB58E3BE7219E70641DA073FA582A6B11F8B547"
+    },
+    {
+      "relativePath": "plastic/plastic301.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "163C1534D5CB13B304AF123C5961F60AC3DD1773148675E96FDB7E468C155C9A"
+    },
+    {
+      "relativePath": "plastic/plastic321.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "A9542EE2EEBDC4CE1CDC23B1E7561766A2000E352804F7C38E98067E23E4137B"
+    },
+    {
+      "relativePath": "plastic/plastic329.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "C78E40757BF8D6728C124EC34644563102B677DED29BE69B36A19FF44DCBD195"
+    },
+    {
+      "relativePath": "plastic/plastic336.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "6B36BE228178879D1EB090433F768589C109EEB7772B785FBF5D3C7952019211"
+    },
+    {
+      "relativePath": "plastic/plastic340.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "4737F744E32E648DC1711E84CB56D9F453AFE9D9EE271F82FDFEAF4B752D48D7"
+    },
+    {
+      "relativePath": "plastic/plastic354.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "82C007F3B58BB183D0CF048B00308C7E9DC0A0BE49213EE7DB178E541223BEEA"
+    },
+    {
+      "relativePath": "plastic/plastic356.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "8B3AF4C5F1C1533D5534AC5FCB1577BA1EB84FEF699A3A82028606B4043CAAB7"
+    },
+    {
+      "relativePath": "plastic/plastic357.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "33E291289B32FE975A1576AA28FDEBCB24F94B5B28657AB1AC268ADAE14328BC"
+    },
+    {
+      "relativePath": "plastic/plastic358.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "8A7FEB499061A9FB97F270C5FD7958813561D76D75E286BA21035091C76573DE"
+    },
+    {
+      "relativePath": "plastic/plastic360.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "94E4EBA94173CCE4E19C4356549D317D6D4F9D79C144436C7F26ADE6B490270D"
+    },
+    {
+      "relativePath": "plastic/plastic364.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "C2BC088C8E2082ED3D0CD72EC1EB7D1D329B961509741DA37525AB303AAA3D74"
+    },
+    {
+      "relativePath": "plastic/plastic365.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "3062DD65794D177B88BA6DABE3948A1256A890ECCDBDAB7DAC29E47D97748BA5"
+    },
+    {
+      "relativePath": "plastic/plastic373.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "24C0388EE64BE0310FC3B57FDF0FCC894E3E56C4FEC1675E00FFC91CAA919ADE"
+    },
+    {
+      "relativePath": "plastic/plastic379.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "6EE988C39DF74A3D4BAE4662D28EF523DAF7E2CA4B0C0B2FC550CB3336FD72A1"
+    },
+    {
+      "relativePath": "plastic/plastic382.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "5024BA701A30817BB3F296F857B4B0FA31EF0ED76637553C03B3C0C5BA242516"
+    },
+    {
+      "relativePath": "plastic/plastic384.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "DEBBF86C08871D40D9C094BC8E8392D7698DB6F0AD31170785F722BA140C5A4F"
+    },
+    {
+      "relativePath": "plastic/plastic385.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "73F8991DEF6DEADB06C5F31A9B69DD33DCC9D041EF6FEC48AA8A2EE06134B31B"
+    },
+    {
+      "relativePath": "plastic/plastic395.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "9DC18C5008B827FE714659B0240A6CE2984D9A55D8EB5B5C7073B438347A649F"
+    },
+    {
+      "relativePath": "plastic/plastic397.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "9E666ABEFF19F37BA945CE8C6CD5496A2043747257D8D0D2CC245205F57AAE0D"
+    },
+    {
+      "relativePath": "plastic/plastic4.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "BFA51700E80CB967C6A904BECCE781399B1CB990DFD444A9CEB217BD44EB8399"
+    },
+    {
+      "relativePath": "plastic/plastic413.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "5ECDCE1F0C64E1E0C6DD90D2097EB24685E743369A48E02A787D0D8F4D7DEE65"
+    },
+    {
+      "relativePath": "plastic/plastic42.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "7A5D6BFB40B0BE7E090CEA22E45DD8A66BE3E2E47D92E1FF2B68E819A9338E68"
+    },
+    {
+      "relativePath": "plastic/plastic435.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "EDBE3956999482B4AB2EBE1A75E0FFF214CF86C7D96C205C95286FD3551C30F7"
+    },
+    {
+      "relativePath": "plastic/plastic440.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "286DE05A374690C68BE861DE898597C49905225C0962731C24CAC142CAAA9141"
+    },
+    {
+      "relativePath": "plastic/plastic447.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "035D22330D0D075CC9F336A640224688346994D7F0F9E7512216ACA90D1FC505"
+    },
+    {
+      "relativePath": "plastic/plastic454.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "ECCD69B3909C969780EDE2CA1603B3FB72BBBBDB91E54A78EEE2C400F3ACC495"
+    },
+    {
+      "relativePath": "plastic/plastic456.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "7D382483030FFD24D7CF9AA827D196604B4309F72D375CEB6EB0672C9869580A"
+    },
+    {
+      "relativePath": "plastic/plastic464.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "04765F074DD08BDAE1387EAC7AAD0EA5B047071A2A4EE4CA494B4F868471029E"
+    },
+    {
+      "relativePath": "plastic/plastic466.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "CDF31D4BE271B09A4AFDC70A58EA49BEC20DF0AC1B1D3B2B6D7336500ECBC503"
+    },
+    {
+      "relativePath": "plastic/plastic47.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "8CFC88156E367BE7E00BAEBC32CC97607794F2FB94892AFF8BEB28878C4D93C1"
+    },
+    {
+      "relativePath": "plastic/plastic474.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "4DD995989AA9414B21B21CDB5EFFA88BD361D3A549D93E8FD460A4FF652897F0"
+    },
+    {
+      "relativePath": "plastic/plastic56.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "5F196349256F720044B8222E8E7027B95AB12AFBD042C8C08C86E1EBF7637DB8"
+    },
+    {
+      "relativePath": "plastic/plastic57.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "4674E3D6EEE6F7ED7B4E67E6B00D0AD920DACA0B38B3B1031C36E5A17067DA94"
+    },
+    {
+      "relativePath": "plastic/plastic65.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "00FDA87186FDAF0484E7E3E3C5A56A22556C6C12C1D042C65D19821CFA460BC2"
+    },
+    {
+      "relativePath": "plastic/plastic71.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "06210EE684574356308AB6A75B5C7CDEDC9959A0B1033B968D98D1DEE7FB5B90"
+    },
+    {
+      "relativePath": "plastic/plastic80.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "350124B58B826B16E7E73331B4C16846229343A1099C61B3868BFD8BD9CA8075"
+    },
+    {
+      "relativePath": "plastic/plastic84.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "E601DA110E32D80F61767E7551BBB7840D3C87F3A3BBE2B1040AE02124094217"
+    },
+    {
+      "relativePath": "plastic/plastic96.jpg",
+      "label": "Plastic",
+      "split": "train",
+      "sha256": "D22ED88164908CA988680A02DF3F580E439258DF4B378901F25D83C1CD77BEC1"
+    },
+    {
+      "relativePath": "plastic/plastic103.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "87B7C1963F3EDAF573CA0B650117B57F082754CF03E96E9B5F32C89BB0D4BAF3"
+    },
+    {
+      "relativePath": "plastic/plastic108.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "D80C2BE26802DA61053A83EE095EAC4460A9A505CC9B757FDDCC3649AAA48265"
+    },
+    {
+      "relativePath": "plastic/plastic132.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "554E898F89E123B1F1801E9863D60CC789277DC2B5B62112F6C7CF9A7B603BDF"
+    },
+    {
+      "relativePath": "plastic/plastic146.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "9B7B14D2025B1827110FD60D02A54B605E6B0E18DA547C35DC240F9B324FA698"
+    },
+    {
+      "relativePath": "plastic/plastic168.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "48F49B87A652760A34AF2B71B85A03AA1F4F71B522D6ABEC5C9F917CAEB60C22"
+    },
+    {
+      "relativePath": "plastic/plastic185.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "422899CBA7912927777C3F682CA2EB7400F067B69A908E15C0026779E3FEA928"
+    },
+    {
+      "relativePath": "plastic/plastic196.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "9B1FF3737DD984D1B81ECAE4EF290F894CEE197EAC3B1E586200EC186A20EAD4"
+    },
+    {
+      "relativePath": "plastic/plastic235.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "B4EAB673B773E0025EC0CC31B13705325713A712050C17B2EAE710519F92AFF8"
+    },
+    {
+      "relativePath": "plastic/plastic255.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "EBE79AFA3DD50C78E83C327AB3A3AE88E386CF2C65B149408BF63BD8E297D943"
+    },
+    {
+      "relativePath": "plastic/plastic272.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "6C0952547164BD6BC5BAB5A971F84456C1BAC30A983758CC51D5E141447F8BB6"
+    },
+    {
+      "relativePath": "plastic/plastic28.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "FE828481C8FF4561BA61690FB4DD6D9B9448A95814FC7099B3D50293A1933440"
+    },
+    {
+      "relativePath": "plastic/plastic319.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "BF75D7442A831A48B49342223E304C1507EE3108262B23AD8ACFF182CA040D28"
+    },
+    {
+      "relativePath": "plastic/plastic437.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "DC77CC81DE1F518E90B34190CA84ABA0C5B91BF020316C34B95FCAE257D9C13C"
+    },
+    {
+      "relativePath": "plastic/plastic477.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "B3C8C568C58070C6A3F7A5D14BF153086C2982C1F35528CB90D7F64DDD33A852"
+    },
+    {
+      "relativePath": "plastic/plastic64.jpg",
+      "label": "Plastic",
+      "split": "validation",
+      "sha256": "DAABA9DA8E9B2D76AAE5C21030392F8069BD053C9993B2B227F6DF5DED49E03A"
+    },
+    {
+      "relativePath": "plastic/plastic110.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "1078B4398EE115A73D3AB007959C970E3230CA232D840E2D00D4F6038949D6FE"
+    },
+    {
+      "relativePath": "plastic/plastic122.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "54408331BAE646CCABEB2E77330BC9430D6C6EA7440F294AB7AEED0C458B4ADD"
+    },
+    {
+      "relativePath": "plastic/plastic147.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "8E8E7E44749452543840BFFD4D52CEA0A9CB0BFDE68FAC8188055F5BF884DB62"
+    },
+    {
+      "relativePath": "plastic/plastic161.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "AFA02CDB3AD470CF5BB1A5EE4D6297D3B0228EE7E2E48FC5973370F91DDDCB46"
+    },
+    {
+      "relativePath": "plastic/plastic166.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "4153554F90520551AD05959E1E6631483D5F34669E59412D33E8CCAC10FF7879"
+    },
+    {
+      "relativePath": "plastic/plastic176.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "72ABDCF185DC7DF2D4679D0449F54656B550E7E80088EC8BBE94598F51638FD9"
+    },
+    {
+      "relativePath": "plastic/plastic186.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "7EF599E5EDF2B0C5BA84992507AA5A90250FAF7C1FA9CBC93C0C42601A0E0C24"
+    },
+    {
+      "relativePath": "plastic/plastic201.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "1E0B2094A10BEC25A65F4C01B6F7F8ECD6DA63825F27829D9631360F8BA3AEDA"
+    },
+    {
+      "relativePath": "plastic/plastic211.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "1F3BBD7DA2C877BA9A65F9083D7EC14B211994001F10F8F01D2A081C8D604301"
+    },
+    {
+      "relativePath": "plastic/plastic232.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "A091E7139DEABB255C353DF965A0711759DDFD479CD2D691D67A30E14779742C"
+    },
+    {
+      "relativePath": "plastic/plastic298.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "F205E53419A78F56B78AE54B0053F3A437CDBA809CC480F79D50E2703F11C2F5"
+    },
+    {
+      "relativePath": "plastic/plastic326.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "8674E04EE46792C5CC1C5148B070495A749F189D0495F18D9F8B29DF428DECDC"
+    },
+    {
+      "relativePath": "plastic/plastic338.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "7DC8EC4EEF571B4482371569DF63A0F8F7ED8F22E38B99EB4A2043AB55D93615"
+    },
+    {
+      "relativePath": "plastic/plastic431.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "69B2CF41BCF89812D49459A7C849277C1678FBDE22CB63FD6981EE7819739F4A"
+    },
+    {
+      "relativePath": "plastic/plastic478.jpg",
+      "label": "Plastic",
+      "split": "test",
+      "sha256": "46CBC05C854F0F1D952E1A79EA96DE55E43928BABECF1157424F7EF2A94E6686"
+    },
+    {
+      "relativePath": "paper/paper1.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "25063C2320FD0FFF4DC04317A7627418695C9970618A48073BB79CB3E542859C"
+    },
+    {
+      "relativePath": "paper/paper121.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "0611DB0E706C308FB625BB6C83494421F71D00C224956430CB258017D3FD286E"
+    },
+    {
+      "relativePath": "paper/paper134.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "ED495F4F9C3439058D41999CF1EEE407C0EFDCA55B6EE26DBA92285712D7BD4B"
+    },
+    {
+      "relativePath": "paper/paper139.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "21EDE1CB8D8163FD7255917D18DCE29E6EF5E083970FFCF8A7ABC28154994173"
+    },
+    {
+      "relativePath": "paper/paper149.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "0970CD522F3EDFD684615E01241735C3E6FEB4F81D7088BDC4B174E199819666"
+    },
+    {
+      "relativePath": "paper/paper15.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "AAC615F56E68623E06DEDE09BB4A555A78F3E57FD0A91C7A290EC04F6D240863"
+    },
+    {
+      "relativePath": "paper/paper159.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "CDACF1D7696837231FA1C2D2A1806799398F29A54B74664A2D7501D259957DE9"
+    },
+    {
+      "relativePath": "paper/paper168.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "6D76C054D32B26EA011B9CF8F3587C5A4BB0BB1369EBBD50F2876FC499867AB5"
+    },
+    {
+      "relativePath": "paper/paper186.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "8474FEB827C0E0E31C261BCB535898B1B22546039ECB54DAEABE6CDBEF723F8B"
+    },
+    {
+      "relativePath": "paper/paper203.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "A9F5691E645A1D36673C7B390557F391C7EA4DDDA2A12ED6932974FD205327EA"
+    },
+    {
+      "relativePath": "paper/paper207.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "E943A0022479A2EBC65E0C288FCDFC4CF1EA811EC69731BECB49608EB01BA3C6"
+    },
+    {
+      "relativePath": "paper/paper231.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "8F7C78A2B3B24D2C20998F41AB7454011829FCC96970BF5AAE106C7D66538D3A"
+    },
+    {
+      "relativePath": "paper/paper232.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "C678F16F9C4B2E1BB91129B79D9818B46F82CD812CC83E91636798736D1E7AB7"
+    },
+    {
+      "relativePath": "paper/paper233.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "7F345D8A55B4621FBBC8B3CCB541E98DE637D28454282DFB512D1DEA0FDE3F17"
+    },
+    {
+      "relativePath": "paper/paper245.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "1AB95B775216E6CD863740CC9DA770D680904F698F054BD22F625AE9AD84B83B"
+    },
+    {
+      "relativePath": "paper/paper247.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "5ECDC4745F35BE7F4F3BE4AB7AF337B25B198985AC802AD8E7F0D3F79E8F95C4"
+    },
+    {
+      "relativePath": "paper/paper253.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "35110D355588AFF72CE48CD838F1993A63B2F84C93F07724655B3A887B17CF50"
+    },
+    {
+      "relativePath": "paper/paper254.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "70E314C239A2C9DA73B825E1E9E42B84AB8CEEEEB35F8810A7ACD96E37129EDB"
+    },
+    {
+      "relativePath": "paper/paper282.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "25162460E1C82FBC04724477C03DA515D8F138719FBDB6EFE42BF6A73E95D396"
+    },
+    {
+      "relativePath": "paper/paper283.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "CC0B219C5A7C300B9802A9C81EE8180621D3C667540DE93DBCF9E04D00787EC1"
+    },
+    {
+      "relativePath": "paper/paper291.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "4047EA7E2F5DBFB3BEF5606D105483EBC5E87AD824B83F61628D8A1D2C044829"
+    },
+    {
+      "relativePath": "paper/paper299.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "805325E683B5B94A070BAD3D6D1CE98C8038993A557B39F3AE0F10ECBAF0BDF1"
+    },
+    {
+      "relativePath": "paper/paper303.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "F8D3AB2EB84000F3E6FB595AE0FE2EA1BE6364437E583D81D9ADCEDA834F398A"
+    },
+    {
+      "relativePath": "paper/paper304.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "953E192EE58B10E3A695E1177C54874412835745B9DCBD14E1BF985ADF427803"
+    },
+    {
+      "relativePath": "paper/paper306.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "73363A36AE033A534E62C2150C2AE4285453D880A16F2FAC628AA7059589D613"
+    },
+    {
+      "relativePath": "paper/paper308.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "68029ADB26F1B9C15345104DB45EF4D0757F586D5D5E6A1632D2D912B4C0D709"
+    },
+    {
+      "relativePath": "paper/paper31.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "9CB0F0A8B09D20626752B88D2F1D30E13FF4012B2052639B07350D04F28D023C"
+    },
+    {
+      "relativePath": "paper/paper310.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "59604B5D9853AF847AA620101FE9EA5E89818E581E6FD454A04DAB67BC39B4D7"
+    },
+    {
+      "relativePath": "paper/paper319.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "F5BA9E9B9DC32963287E06E70EFE72FB458F0B00424C434A8D644038B980DDE7"
+    },
+    {
+      "relativePath": "paper/paper325.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "29427083290AACB32621496450610F915E0EEE1FA2B492557075E082FB963EEB"
+    },
+    {
+      "relativePath": "paper/paper332.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "E7376BD5C514B30AAA1A20C30A90AD6869C68DB9877A9627C40480FB61AF0D50"
+    },
+    {
+      "relativePath": "paper/paper338.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "30E1B52627648DD1BEFA6133789E732A2FA77CA53CA802B112AF4053972397FB"
+    },
+    {
+      "relativePath": "paper/paper343.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "6C716828B1C48D294CCDF484F4B8AAA197078EFA5C918E60F05F760D4757B3AF"
+    },
+    {
+      "relativePath": "paper/paper344.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "8CA08DAD62783CF2514E949B92800E7DD56EB8955B833103EEBBB342C2483633"
+    },
+    {
+      "relativePath": "paper/paper350.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "EF6B15402023445819E52326F1CCE2A9D7524D132AD61431619F9A19715EA2BC"
+    },
+    {
+      "relativePath": "paper/paper351.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "99630D53913D646B55B1B1F227789B1FF166D337DF1CF12AA87EC70CB0B12FFD"
+    },
+    {
+      "relativePath": "paper/paper359.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "9C732E082CFBAAF64CBE6D7BCE0E3C7925B77D4DB841CB07C9C4F1575FB430DB"
+    },
+    {
+      "relativePath": "paper/paper36.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "D20CC7E0A9CBBDC163183C88CC37D65D40156001F931568B5BD944F42CE433AA"
+    },
+    {
+      "relativePath": "paper/paper360.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "C3CCC0942A44B9BFC38F6B1E9C3BBE2610F09B48DF1C3048EE674E30DC6686AB"
+    },
+    {
+      "relativePath": "paper/paper361.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "DB7B919C6ED217CFED7CA0C032703AB1CA24731FA7BFC50F5070BC7A5BC874DB"
+    },
+    {
+      "relativePath": "paper/paper378.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "B72CFADD1BFA0CDE78043DD73D0F17FF84CB48962DD5545542FB3B0C6B052264"
+    },
+    {
+      "relativePath": "paper/paper390.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "DD00E15032CD6170CABAB90835752A890C665C8BE1B4595629ADBBA4C35ED38E"
+    },
+    {
+      "relativePath": "paper/paper393.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "C832FFD8B7D0591966ABE5147AD53CB2CEB0B47FFD5CDAA4AE4A78DF670AC0CE"
+    },
+    {
+      "relativePath": "paper/paper399.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "6C15C94952ED7B3D68D37AC959B7EB79AF921100649F312D6779F78C131B4600"
+    },
+    {
+      "relativePath": "paper/paper411.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "F5D2B72BFA7372201C49690BBA1081C936C5554AA18E3CD7FA3A1DCB31FC8A3E"
+    },
+    {
+      "relativePath": "paper/paper415.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "48C32D52AB6F8552D56BC150D10972479EFE616A6CD3EEACF4D157A2A6898B42"
+    },
+    {
+      "relativePath": "paper/paper43.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "DAB73DF4DAA8AD0D4B5E8B8225C6C9E148746690A83C8E1EF36A3A3524297130"
+    },
+    {
+      "relativePath": "paper/paper459.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "D27E94858036FC53947CB3D3747D7BF1F1DC8CDDF6D03BFFA1F4742B84B61D6F"
+    },
+    {
+      "relativePath": "paper/paper466.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "C76F0FB0E0C2A4B00C462F434438309E32E12392F729658269997D3626BD7D50"
+    },
+    {
+      "relativePath": "paper/paper473.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "22C8B0E6530B57C37B73985C1C74394372C9C2D4CB70D080C01CF6689143CFE3"
+    },
+    {
+      "relativePath": "paper/paper477.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "75BF7BB9A46B9A7555D98127C5BEDD0402BEDAB7D13F5F10F80512F6EE34A618"
+    },
+    {
+      "relativePath": "paper/paper479.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "3B82772D2649481097E9D843F019974BA6F375ECAAABCC8D4339B00FFF38F9E0"
+    },
+    {
+      "relativePath": "paper/paper484.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "AAE61CE624C9648ED92D509EEC4D36D0CAF7825F064CA460533E0BBE8D3CBE3C"
+    },
+    {
+      "relativePath": "paper/paper493.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "C0E2A3A37B098B4B4923DC3BB67A30ED502867535D837D0BC8063B1322FD0885"
+    },
+    {
+      "relativePath": "paper/paper51.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "66D1FBBD073C0676B85450A5D1494337E93F581E81A9EC9BE3BC2A7FF5759245"
+    },
+    {
+      "relativePath": "paper/paper516.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "2192C4E4D3E7ABBE057E4EA29633C1A1BC34EBE571191A94F856E16588ADA713"
+    },
+    {
+      "relativePath": "paper/paper517.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "944939B365CC992A557100C9B9010D40716CCD9F98DD1448B5C6135300C42C52"
+    },
+    {
+      "relativePath": "paper/paper521.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "4F512939AA5CCDA50AB7BDF636C01BF13E54DD33816ADF911419E5378691220E"
+    },
+    {
+      "relativePath": "paper/paper527.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "5F0563D1616649C3E42B0B1217EC1C2B32C6CAF5566D372D92A826CBA8EEE152"
+    },
+    {
+      "relativePath": "paper/paper531.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "19DE2C32E6481800BB60F418780FA2062E40501EF9B4EBC6E1DDFEC513D4169B"
+    },
+    {
+      "relativePath": "paper/paper532.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "8BCD2587BAB0E7A5DB16C85AB5CF9128FEB66E014ABACA8DFA4DE307BC431706"
+    },
+    {
+      "relativePath": "paper/paper533.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "2BFD415E787FFAA602C1EB66D53B7CCF998A1CB29516CBEAFCB1C507D51298BD"
+    },
+    {
+      "relativePath": "paper/paper536.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "4809A161E34E14DFB8DC5A96F3BA7290FB382D810B31D82E81A8E3E2F64F3587"
+    },
+    {
+      "relativePath": "paper/paper544.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "FC2C6AFEF0DBDF818A4BD80028819E10BD16CF16831C762EF49A6BD64857EDC4"
+    },
+    {
+      "relativePath": "paper/paper548.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "3364B945CD88B7238CD23DAB9B5E95EC3DA2EC3310082B3EEF4DB34B5F5EF833"
+    },
+    {
+      "relativePath": "paper/paper572.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "F68E3A0BF970B94F85658C50B07A0DC6076125D56A068F89BDEEA5A7228B23C8"
+    },
+    {
+      "relativePath": "paper/paper575.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "38119FCC2F80936B404EF9B72083CAE5E9D8FC8D97EC28E771E3B7FD5C215680"
+    },
+    {
+      "relativePath": "paper/paper581.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "9E39FE347FECA5439BDC81B9D343A22DAA7CC6CC607E278B29F0394ED5064452"
+    },
+    {
+      "relativePath": "paper/paper588.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "18E0117F5F511FDEEB8A0561D5DF892B1136C923CCC992A9C6E83F728D06A0E1"
+    },
+    {
+      "relativePath": "paper/paper68.jpg",
+      "label": "Paper",
+      "split": "train",
+      "sha256": "6FC4F8109CA48036E6BCA958B629C3E35C6484E3403B0B6410BE3814D0B13395"
+    },
+    {
+      "relativePath": "paper/paper128.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "85AFE3C81506544F2E5961185DCDBD6ADAE491710DB4ECA3AB9280669A2CB0A8"
+    },
+    {
+      "relativePath": "paper/paper148.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "1D57D7983CD65298C13A0AEDE73A25CBC3578887442CB7218CF64D751FED3319"
+    },
+    {
+      "relativePath": "paper/paper173.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "0FFC10AFAA6661B7CE9373BCDF1A1EC0DE0F5415F6DA4E441FF4F15DBD9E9429"
+    },
+    {
+      "relativePath": "paper/paper189.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "D93F7C96AE0C7AF515D9C684B47FB7EDAE53CB35C72FFA26CA214FC87E990DD4"
+    },
+    {
+      "relativePath": "paper/paper204.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "7D19F0D696ECBFB6E53877C9D0FE4E84405FB22A05BDF72BBF2DB286533D4282"
+    },
+    {
+      "relativePath": "paper/paper258.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "D5089D5391B1C8C5223C84D74F3CD937C89F32967FF3086F8DB6E80180144502"
+    },
+    {
+      "relativePath": "paper/paper333.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "DFEB4FDCDD947B93D4FE0DDE400F131C6D1E0B53D4FC95777F925C3D421D2499"
+    },
+    {
+      "relativePath": "paper/paper408.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "92AB66CB5BD68B2BC3093C9F85C01CEC2EE94384304179B81147C3AC396FFC7B"
+    },
+    {
+      "relativePath": "paper/paper515.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "AD73F6F573594005DF19893AF48A002C721A9478E8C14A68E9F39503E28EDD04"
+    },
+    {
+      "relativePath": "paper/paper540.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "C3A2A284F11776A37DB8B0D354F6C2AEA9D46B9439709F4A79AEECAF577CB8A8"
+    },
+    {
+      "relativePath": "paper/paper571.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "026FF2AAF51863144D94AC30C00A9EBAD58CDB01335F58128474E1B3BC386CA7"
+    },
+    {
+      "relativePath": "paper/paper580.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "41B57D2C0C364EDC6D89B34D2E318C64088DB2D0EB6D54A3551F1FC892484359"
+    },
+    {
+      "relativePath": "paper/paper584.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "3AAFD94B9EF477F76FA3D6D86224B44680363ABD0EBBB7AF3A99930876290C3C"
+    },
+    {
+      "relativePath": "paper/paper75.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "7642D2055D44774F5B59D70985A1EE904A568DD146E0965B7E78F1F97883C2C0"
+    },
+    {
+      "relativePath": "paper/paper88.jpg",
+      "label": "Paper",
+      "split": "validation",
+      "sha256": "0F50ACBFB49029B1B650B57EA8A7D8564EC544D9C9F5D541892F9F04D217070E"
+    },
+    {
+      "relativePath": "paper/paper120.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "0EED8D0B7441939E509E4E056569C75E0B316D5F90BCBD76E3DFC68EF7DC329F"
+    },
+    {
+      "relativePath": "paper/paper130.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "75773FEAA96F67FA6FA6DA14B3CAEF3311DC2786E50C6F69E0FE20E0927DC6DE"
+    },
+    {
+      "relativePath": "paper/paper131.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "B26BA9D2AA251F9ED74D4F9B7BBB37EB2B3EE1C921501C5C279EE50194878916"
+    },
+    {
+      "relativePath": "paper/paper381.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "35415039975290F0C7D36C93F5FC684C147E8632E93E9ABDDACB2CFF35F0AAD9"
+    },
+    {
+      "relativePath": "paper/paper389.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "B09477DB1FFF5F30DE4DF1E23E2D951A850EBBFD6353BF14B6E20BE2B96EE106"
+    },
+    {
+      "relativePath": "paper/paper40.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "4370DD35CA450CBD3185BC1AAA255FD339C44005E04956C1FFAB801E5B5EDEA6"
+    },
+    {
+      "relativePath": "paper/paper410.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "EF7DCC0DFF5FE504BB98A46C5F1BC2BCBDF7B98227D5D045501A4FCBDF6F30B8"
+    },
+    {
+      "relativePath": "paper/paper420.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "E639D177FC6A0930EC7F2BD86175181707E8534140DBFE3A96468E29324F5F1E"
+    },
+    {
+      "relativePath": "paper/paper429.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "AB61A29F1B2D8316D13160A649F2D0682854F9B3BE842F657536B6B52F134ED9"
+    },
+    {
+      "relativePath": "paper/paper430.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "79896519040B595512846383486889BD27125FAA45C43DEBEBB385170EBEBC26"
+    },
+    {
+      "relativePath": "paper/paper47.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "F40EAD1AC801A3FB2E9520C1F383952CC940A9E958F3A7DC3B33C402FFC061B7"
+    },
+    {
+      "relativePath": "paper/paper480.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "74CA7D71EC4C8B9DC003F5F27B615E2AF40E9FF02F9F6E0D11DDE9057F8647A8"
+    },
+    {
+      "relativePath": "paper/paper483.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "4F7D072AF99CB3068698B493CA467D309B47BA06052532C40A0504B439D27F18"
+    },
+    {
+      "relativePath": "paper/paper555.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "864D3E080DBBFD68BAE03035DBF482A1CB2879F9236982A2B0103BB4F122A33B"
+    },
+    {
+      "relativePath": "paper/paper83.jpg",
+      "label": "Paper",
+      "split": "test",
+      "sha256": "B802C684C77EBC0DEF38D2769145E5F9BAAF1E14A97B6B52AF9E31F4615DFDAA"
+    },
+    {
+      "relativePath": "glass/glass101.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "9D56E6E03F7F995DF99576E22433FC6733EFDAF0D27E3E85E7C74C6B5C14D38C"
+    },
+    {
+      "relativePath": "glass/glass111.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "313CB0D4734FF40AB3077207506121DB14B6227C944A80F39CC16CCC1BD0E8F0"
+    },
+    {
+      "relativePath": "glass/glass112.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "40744CB88BA72CD24570D624727DD0D6C7FF94A6ECF813FBDE0D52174ACD7B84"
+    },
+    {
+      "relativePath": "glass/glass113.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "03DC0B4A954AE8B2A9044EB853CCB35C232B5D0BB7077C3CFF09DDC1E813708D"
+    },
+    {
+      "relativePath": "glass/glass114.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "6098988022480B9C9B7472AED9C531D64279A3EB9F19C255B0D991458D03C7A5"
+    },
+    {
+      "relativePath": "glass/glass120.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "F40585778DE2EE95C4D1E2FA538B16BE129899EE5C76D84039A1DD94333469DA"
+    },
+    {
+      "relativePath": "glass/glass140.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "668D2574ACA8FE37648C3B6D05DF8CC0C15AFCFF3B7E391AA3441CC1D99C8364"
+    },
+    {
+      "relativePath": "glass/glass151.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "A7A226107CCDAEDDBEB8E7397180D1F352ED98AC9A4BA1DB83B000732A656B15"
+    },
+    {
+      "relativePath": "glass/glass152.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "0C7CEFB069557730F9DB56D0D4EE585A0DBC675721F0EEA74E523466D6950136"
+    },
+    {
+      "relativePath": "glass/glass156.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "663993B05999FD215301AF80D27832C79C1798971A7EF073F57ECB579FF5453B"
+    },
+    {
+      "relativePath": "glass/glass162.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "0112AFAA0A92911EC345FBF99723DAD11D1B7005CB0D923B2526CB4CB33CC56C"
+    },
+    {
+      "relativePath": "glass/glass165.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "14F4D3594F588FF75368975E954CBE0383E63B5B7444BDD477924B6576F2C29C"
+    },
+    {
+      "relativePath": "glass/glass168.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "BD31E2440417FD22ED539FF5164B80269D163FFFF1B48A2C99DF3E4AED9BF52E"
+    },
+    {
+      "relativePath": "glass/glass174.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "01AB3F001CC739FFF5EEB801BE46140C80D43A4577384FF20A1ACEF9F446CF84"
+    },
+    {
+      "relativePath": "glass/glass18.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "5B983FF2822323F95DEA5EA7147F6F663EE926347A3EE65062F2D6DFB3277F45"
+    },
+    {
+      "relativePath": "glass/glass184.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "9E2B82A7D9E1B266764A7735B9F8D6B10530D15063CCD9180A9B5A91FC8D1D9B"
+    },
+    {
+      "relativePath": "glass/glass185.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "C1D7A8A84753D430E208139416F6CE1CDB3C897A50B2F284632DD4D30805ADD4"
+    },
+    {
+      "relativePath": "glass/glass201.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "F217722BF9BF5F719BB4FA12D8DD4D7B829FF92ED1827A8D3F798A41A0D35BA7"
+    },
+    {
+      "relativePath": "glass/glass219.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "0B1F41875318DD10C74038EFCC46C9457B4A3DCB5616FC54394A9B6E58D32291"
+    },
+    {
+      "relativePath": "glass/glass22.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "C1277F608DF20F1121D902F157C7A0FE0684CA732BCEA485E7164D54A4746052"
+    },
+    {
+      "relativePath": "glass/glass224.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "465CE672C482EE53530F99CE33B0BF787F13576BF6E3A6EB8147B2B15EE4D0CE"
+    },
+    {
+      "relativePath": "glass/glass237.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "48E70823113177375748A7B0C3226614DE98DD109FF3D665BE2920F5E7264ADA"
+    },
+    {
+      "relativePath": "glass/glass245.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "9BA5ACFECEE46BD977CE2FF7CB52B3BE768FC3F487D17A2B3C7C5486A8DCBCB6"
+    },
+    {
+      "relativePath": "glass/glass246.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "DE00C2F9D796D7CE77D8460A37CA33C0281335E00B1D06C1CD908A1560C88BD8"
+    },
+    {
+      "relativePath": "glass/glass253.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "ABBA391AED4DC16B98CD8D760275783319672368D9CC928167BE3C821CE16D8C"
+    },
+    {
+      "relativePath": "glass/glass254.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "49B80C75F7EEF7B103083F8E1D61055A6ACA02C33100C13CA19C752D9CD81C73"
+    },
+    {
+      "relativePath": "glass/glass264.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "B80A9093E3923B2EFA86AEC48587315C63A62BE43ADA743606B5F77CB8A4EA0E"
+    },
+    {
+      "relativePath": "glass/glass268.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "7C5D74FC1D111DEF2783FA121C6246D01BE3BEEB571C26CCA4410FB2E4012BF4"
+    },
+    {
+      "relativePath": "glass/glass27.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "EB4BA3739B7ADC6D23E30CC8B461A3099EDA76A8F6E7520F2F3529DBFE5EFE56"
+    },
+    {
+      "relativePath": "glass/glass292.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "3B41C3A115D25E41FDCABD738D207E7A2F99F45519CE8AD45A58293DE281AC33"
+    },
+    {
+      "relativePath": "glass/glass296.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "C0A7ABD833427FBAB251AD491CB50BE8B6EDB760E0D3DC656FC80886A5BDA040"
+    },
+    {
+      "relativePath": "glass/glass307.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "EFDA826F5B6697DE60643150DB49B8918C982F6E8746A8D6D6DCAF4BD279EDBF"
+    },
+    {
+      "relativePath": "glass/glass308.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "C0CE0CF6611D7BD34DDCE4D913E41EAF2CF2D1D97F56AFA8546FD98D9C1A9366"
+    },
+    {
+      "relativePath": "glass/glass312.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "83CDEDB5BD0CDAFA92FC5DC81430BDC3A00B508D32008ABDE5D408DC024C4A62"
+    },
+    {
+      "relativePath": "glass/glass320.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "86FDB5A3F497B81041C5EDA5FF5C1EEED5065F27BA40687A4390F40C56562C1B"
+    },
+    {
+      "relativePath": "glass/glass321.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "F1F6B0D8958793E1B761B783767F1548519C9752698CBAF104F7C4D3F25F66F2"
+    },
+    {
+      "relativePath": "glass/glass331.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "BB99332328123A6C2781F265A2D212ABDA1FA629BBB5AF76587E9FAB118228C4"
+    },
+    {
+      "relativePath": "glass/glass339.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "D4F6D4E6F897648CE1A523728B448C2942D307B91FED51A070A5BBD095D05553"
+    },
+    {
+      "relativePath": "glass/glass342.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "B3F0068E9B748FE0675042FADE8DB77CA0700A205AEE04F098DB00DE39D2163D"
+    },
+    {
+      "relativePath": "glass/glass345.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "5A97DA39B78064B9B364CB167E6BFFE728104E3A9E89EE3803EEC880CA57357A"
+    },
+    {
+      "relativePath": "glass/glass35.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "A7B12B1CDC0E41D0D77C7E4DBFE941926307B047B5BBE60C2AEF87676F50252D"
+    },
+    {
+      "relativePath": "glass/glass356.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "42936FEE73EBEB8D5E733F9F3A0448C7A5CD6CAB2694E501E2E82868C2902C7E"
+    },
+    {
+      "relativePath": "glass/glass36.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "EC232D0D2FC6F1AA801DEC17CEDABB859E0A29270C84B05FEC05ED2AD08E63FD"
+    },
+    {
+      "relativePath": "glass/glass368.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "85AC6CCD301A01DA12C0B2238D3A1A565604BF1A7EA839B2CD084D98BD7EF6A7"
+    },
+    {
+      "relativePath": "glass/glass369.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "D7E92C0BF35BBD89E620301BBB9418C4DD402514DA897FE341F523B8CA82E5C5"
+    },
+    {
+      "relativePath": "glass/glass387.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "862A9C730B456B44B4B78D0F36B7433C05FEF70911756A62A32CF5918484B013"
+    },
+    {
+      "relativePath": "glass/glass390.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "D7A3A28F5267C6FF29A10BE760C053AD8C4C66A3DA554EC52DB4464447171C1B"
+    },
+    {
+      "relativePath": "glass/glass405.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "E4140946E47CEA6C65CC3470024E17F369813EC3A2AD47CBFF73252E5602899D"
+    },
+    {
+      "relativePath": "glass/glass408.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "74AD083BE8B07BD0445C7571E36344B5D9F1E67747F94A91FB68ED8024CE5916"
+    },
+    {
+      "relativePath": "glass/glass427.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "397ECAFD3816D263B77E35923E90881B8B5577A93AE8EE8D65852A568766643E"
+    },
+    {
+      "relativePath": "glass/glass440.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "C37389B16D810A8444E5D1DC70FCCAE518DF71757B1EC83156010660F00271B7"
+    },
+    {
+      "relativePath": "glass/glass451.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "AE648A635864EAF0812810784F4E5DCF292933CA6EE1AFB86724D3E565D5B7EA"
+    },
+    {
+      "relativePath": "glass/glass455.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "88C4A19AF26F2B4BFD8781ACCA88F80062FD3C2F31C69EFB2F5AD15A446C9A9C"
+    },
+    {
+      "relativePath": "glass/glass458.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "4464510C31BD81E7CF43CFA7E5AC1BA0AC03A462C44BD39925B36B723F3AF415"
+    },
+    {
+      "relativePath": "glass/glass46.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "8556EBA3B30B29EC996AE28A8DEDDFAA0574546AF8DF61A71186B029773A8E07"
+    },
+    {
+      "relativePath": "glass/glass460.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "2D7B7FDE2787693571743A9819C05C7E203AD1E5B1A56A91E5F958B7E8BE4C53"
+    },
+    {
+      "relativePath": "glass/glass466.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "97BAF9536E750D14C54B0096D370E28B4EEA6FA1B272315547E4A18C2989E077"
+    },
+    {
+      "relativePath": "glass/glass484.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "1DE10CCE060AB22EF82969829FB3562ACD4BBFDEFE8D955311EB10B4304FBCD4"
+    },
+    {
+      "relativePath": "glass/glass486.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "CFDA64D080B5F77200BA4AFE4EE4E2FECA0B32618365629F8F0BF6084B5110C1"
+    },
+    {
+      "relativePath": "glass/glass501.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "2885B55E189A43DEC7092927818FDBA46638703A7D8E224B70F00E37260CE780"
+    },
+    {
+      "relativePath": "glass/glass51.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "2050554A0968B5B5485EDFFF6D821F399FAD3A9E16B85353BF3D8FC514B189F4"
+    },
+    {
+      "relativePath": "glass/glass54.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "9A1AA316817747DF30BFF8EF23267EC5BD7D9AF091F9CF18E41717DC84740F25"
+    },
+    {
+      "relativePath": "glass/glass56.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "77FF31BEAD46E3427CE626246877BBD3A6757019E3DB8929D85E18ABD4C99782"
+    },
+    {
+      "relativePath": "glass/glass71.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "611B1D28FBA567CF7B0D4CDB359039211263AE63472011189FB42AA2A89EC6E8"
+    },
+    {
+      "relativePath": "glass/glass72.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "F527881746641648A7B0522A5BF446E6D0E34B08CD1A2EC35308539347637A36"
+    },
+    {
+      "relativePath": "glass/glass74.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "1A7E9B0947A8A7CD79F069D5D5EBD42C6978F759F5069CDB975B5E94F55F519A"
+    },
+    {
+      "relativePath": "glass/glass89.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "D9BC8F7A838F6C01140BA373B3866D137706F05FAEF25AD0FB2870893905607D"
+    },
+    {
+      "relativePath": "glass/glass90.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "09C42F13F1174B8A13F64AF3D6FE4589A14B8A2B4124819BEAD0F3FBFC467D1E"
+    },
+    {
+      "relativePath": "glass/glass92.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "F66ACAC04FB52B0C21EF53F5F79E85B6ADAB16E6EC61CA9A10BB410F8C916226"
+    },
+    {
+      "relativePath": "glass/glass96.jpg",
+      "label": "Glass",
+      "split": "train",
+      "sha256": "92A2B98E4813F70881CAB3A2EF2EB2721B789C86F1A2618EC71F8554EC09317C"
+    },
+    {
+      "relativePath": "glass/glass100.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "4C7CFF0C0F5DACFF26BF871C6D5B96F29B26D536A637BF5FC4DA7FCEA87212C5"
+    },
+    {
+      "relativePath": "glass/glass116.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "514854D3E2A0B7E64D57C036C9794D188F6FD22DA6BD67715DAF90CC6F7DBECB"
+    },
+    {
+      "relativePath": "glass/glass137.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "E98F11861CA7B48FDCA76CFA791301914E8C25236D20568089E841A2D0144DE5"
+    },
+    {
+      "relativePath": "glass/glass226.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "CA0542181ABB36215DA026AA5C02B977CE8D4258878CEE101FB4B6BE30C32488"
+    },
+    {
+      "relativePath": "glass/glass316.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "89004D864142144B6940C47E078186016E3CDA35CC057BC1536312B9A36D785E"
+    },
+    {
+      "relativePath": "glass/glass328.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "C2108239088AC6EFD15A4860E8E6E6D8448B2224B93E345EA6CD760E46BD3E4B"
+    },
+    {
+      "relativePath": "glass/glass352.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "D5057CDF842F5929B03B495DB6AE2438582ACCF9E96ACB641B43FFB3A450279C"
+    },
+    {
+      "relativePath": "glass/glass358.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "1F19DA5BC22EC90742E10F675F9AFF57756E7C51EA439530444F71E778169DC2"
+    },
+    {
+      "relativePath": "glass/glass366.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "719509EA0C6E99E7F6DD9607573795773242094DA0F036268DCA31373D209C0F"
+    },
+    {
+      "relativePath": "glass/glass392.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "DE2D07FF3EDDBBCFF5C93DF1FD4864E784C757D3BE83FDA4408626372576788D"
+    },
+    {
+      "relativePath": "glass/glass40.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "C786A9A24DF9030B543D55D5B37688FC6BB61188F90F82893F2DC021C02467B0"
+    },
+    {
+      "relativePath": "glass/glass59.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "9BE6CAA848A980F2EAFF70803BEBBE73118B0FC967682B839F0785C1E9F7A98C"
+    },
+    {
+      "relativePath": "glass/glass77.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "9809F7C8C1B5F52BA1133DE91BCC83BCE55780D1D58B9EB40E3CDDDFE431BD82"
+    },
+    {
+      "relativePath": "glass/glass79.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "99AF1828B937C04489EB19DECB17B10B72C49AB87040E181BAD34E727CFA30A5"
+    },
+    {
+      "relativePath": "glass/glass84.jpg",
+      "label": "Glass",
+      "split": "validation",
+      "sha256": "4B91AE276E0D7D43D842608A18788FA3F7ACDE3ED171521275707D7616D825EB"
+    },
+    {
+      "relativePath": "glass/glass158.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "D3189E6C0168E9D3E173A1A5F1B39FFC1B0897D142FA9AC5CF8C0EC1F0E9FD59"
+    },
+    {
+      "relativePath": "glass/glass249.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "C209A8EC595B3BE49ED1994932AFB6A10D7269A3D6941C2AC4AE90D331C8D2A3"
+    },
+    {
+      "relativePath": "glass/glass255.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "C9BE8CCE671A82570080D018E80C24256F35B04DDC3D0A2B58ADF59F4DE1CD78"
+    },
+    {
+      "relativePath": "glass/glass260.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "6AB261BEA2414406F198B84340C58CF8942C247A494451077376777AEFC2B020"
+    },
+    {
+      "relativePath": "glass/glass276.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "A49D1E40122001CF0740B594944094CCC4F3F7349846FFC4A699DC13B93CCF02"
+    },
+    {
+      "relativePath": "glass/glass295.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "6EE935357EFF0892280896C41D8F0DAC64C415A0194E28C2E224DD28DEEB176E"
+    },
+    {
+      "relativePath": "glass/glass346.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "4AB77E1502E76A8CADFF8519B63614610314DE00D6046EAF22E850DD33DCE2F5"
+    },
+    {
+      "relativePath": "glass/glass384.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "522C8BE0B80105819ED646FA667F3D4DD35652D85AEC16865237FF6487206B36"
+    },
+    {
+      "relativePath": "glass/glass411.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "9DA4B852EA6C52B018418899E507DD7407D50BAA279D54409379D7BD9857375D"
+    },
+    {
+      "relativePath": "glass/glass418.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "B39B231915CC0A2CE4E871D9675408BD83180754C3E6F76709537A4531B51A92"
+    },
+    {
+      "relativePath": "glass/glass42.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "B2F6FC320DF5A2E21F07E4A7DC8927E99C505C2630ED036EF4FCE8F1156600E4"
+    },
+    {
+      "relativePath": "glass/glass482.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "D1191FD240D92A8DA142B942DB5F34286E18796D39D3391243EAE257769246DA"
+    },
+    {
+      "relativePath": "glass/glass485.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "0E561C15C18303512B8BAAD98B5E5B7920B44CC23AE0D7CB6565D7C5AA5022EF"
+    },
+    {
+      "relativePath": "glass/glass495.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "2E027E4B02EE2D3CB5A743BB61B874F762EE88302B9D3C02E45694A6E19D4181"
+    },
+    {
+      "relativePath": "glass/glass80.jpg",
+      "label": "Glass",
+      "split": "test",
+      "sha256": "3BB32682A12512D9910974E21AFA5A7384D072C28A84FC026F3FCF8ABCB474A0"
+    },
+    {
+      "relativePath": "metal/metal113.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "14B1E55361254BF0F699F918A33EF03B92A6AB54DD5637520652652746056C9B"
+    },
+    {
+      "relativePath": "metal/metal116.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "DD6B44280B3F048029B907D9171FDF54791F0932644EB60A4F8C42005CC818A4"
+    },
+    {
+      "relativePath": "metal/metal119.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "FEF949BE03C4D314C3FF645A4A0F1A25EDC95E5A228AD2E2EA9E8C798878447C"
+    },
+    {
+      "relativePath": "metal/metal12.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "077C55B3FEDBEF7BED89A822A33B6543CC7724B6160928D58D8BFC8354C4CBA6"
+    },
+    {
+      "relativePath": "metal/metal121.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "3836A0711418D666200B8372411A94B4C5BA6C904EB5A9E35284DE911904A657"
+    },
+    {
+      "relativePath": "metal/metal123.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C0027D2191B29A1FEDFE86C5547A16FD38A172E55DBE54A89DC3440416FC3F40"
+    },
+    {
+      "relativePath": "metal/metal132.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "3811593A63B4190976121C5D43287D3B70342ED35ACC52B4A47AA45999F44740"
+    },
+    {
+      "relativePath": "metal/metal141.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "86A37AA48D59B282EACBC926500172C55C7836B4AD45517423C23CC99F7058C4"
+    },
+    {
+      "relativePath": "metal/metal142.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "D0EC9CFC4FCD1E4F8D2CE2ACEF9A3390EF42F98A0BDA76935E4A218D55265EBF"
+    },
+    {
+      "relativePath": "metal/metal145.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "653A71600EF620C2ABFCFE8C1269E2B2366F9D34FCD906DB8D3C2E280615206E"
+    },
+    {
+      "relativePath": "metal/metal153.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "EF6DE590669192C32C1F524528C79909DDB4B0949650855EB6B402C952E9D45F"
+    },
+    {
+      "relativePath": "metal/metal154.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "1BC190A99EFAEAEB043AF606F8597B42BB2C0563B94AC9A19F13FADD40EB27B6"
+    },
+    {
+      "relativePath": "metal/metal156.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C09910726706083DEDFA7D1E13E7DFE2D05CE66C2F422648E52ED2890928CECD"
+    },
+    {
+      "relativePath": "metal/metal163.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "344A7F02C7D2F4CFEB25B734C802EDA5E8C1A683A0FFC57E14A3D1F045BBC696"
+    },
+    {
+      "relativePath": "metal/metal166.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C171A1AD8D1DE4DE1EA8976697B1CA608E9780FF61D7BA0F40DBB0353DCABAE2"
+    },
+    {
+      "relativePath": "metal/metal167.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "15789E4B13E115718D5B2362D6663F0C1C868904088E5FC83FF33884E162991D"
+    },
+    {
+      "relativePath": "metal/metal172.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "849031109BCA9CA152522D22922047701690FE65679A0D648F55F71A0813DA0D"
+    },
+    {
+      "relativePath": "metal/metal175.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "D3982A15A88776BCDDC2A257B2D319D69C3BD23A1BBD7B5C121818DA85F4A7A5"
+    },
+    {
+      "relativePath": "metal/metal180.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "BE03C4E938A384498612241ADE801334B667BDFEA4E815FB13082117B4D0BA8A"
+    },
+    {
+      "relativePath": "metal/metal186.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "F6FBE70EE36FB0907264735E8ABF67EBEA2283DCAA3FCF08A273BAF528AB35E5"
+    },
+    {
+      "relativePath": "metal/metal188.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "6F9179AD6A8FE315A897C71D49199AE16597A8F4DACCE768CF43578FCF4E24F4"
+    },
+    {
+      "relativePath": "metal/metal190.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "4666C6F95E953BCFA6DB4F274732A1864FF40B93FB19DDF76EC0F2E8C588AE62"
+    },
+    {
+      "relativePath": "metal/metal202.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "CCCA49D58894F77B5BC0EF6224121E89C9ADF02EA6397FB84C2C1B5E63EAE4A1"
+    },
+    {
+      "relativePath": "metal/metal209.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "45AC1160C83F9B3E15D55A4E440F2259A63B1BFBB6E85E0F94A9D8FF163A015B"
+    },
+    {
+      "relativePath": "metal/metal236.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "010951F3951C2EC38C5EE138F620C5EE83BF032E36944959AD028AE8F80E5B2A"
+    },
+    {
+      "relativePath": "metal/metal254.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "5F7729D8942296B24A2837B096CB747E61F45FE7FA7DC2C77075548EF881A97F"
+    },
+    {
+      "relativePath": "metal/metal264.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "A7F6E7EE0B6DFDA49116DA17608AE5D3F05A936111EEF0266B6E51C702EC8132"
+    },
+    {
+      "relativePath": "metal/metal265.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "848B01FB761ED29FD1BAD130B3B526FEA747C5338C953900FA117EEC154DE1F0"
+    },
+    {
+      "relativePath": "metal/metal266.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "423DF73E6A1BD921E9E7A1FFEE26F7AB06F57BAC182B063DF421B5B728178F3B"
+    },
+    {
+      "relativePath": "metal/metal27.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "9C2415A47E9B1C1744AB393A6D065820384EA47A23C0A625FA52D8E98CE6A13F"
+    },
+    {
+      "relativePath": "metal/metal274.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "436A9A4A5D914BC949558E40833BB456353635F1C2A766F5E58ADFF761E9972C"
+    },
+    {
+      "relativePath": "metal/metal279.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "9709B271C3549C820F6A85A9371FC47F6502FA9975C76D15F9EA1E6C37A11CDA"
+    },
+    {
+      "relativePath": "metal/metal281.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C820EC4D35EC9F7F74BA3A42D0D5089DC2B9371EEC31D5A81D366D7D1D2F7710"
+    },
+    {
+      "relativePath": "metal/metal283.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "297060838F7D1C26EAFF5197A66B55084A4DE90475477198FE36DFCCBA5E4D5F"
+    },
+    {
+      "relativePath": "metal/metal290.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C9127729EFCF4D2D426EDF5DD69E01F40B204C82914EA03E2E8BB888BB49DE95"
+    },
+    {
+      "relativePath": "metal/metal293.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "9F8888050B7043D757BC860110EDB1D1E20E0805EC25A0C3541CAA02FD9A04C9"
+    },
+    {
+      "relativePath": "metal/metal295.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "9590B871A82A5514E73F9DCF7B7FAF7E8FF3B56435ECE9CF864E7A4C4A55F966"
+    },
+    {
+      "relativePath": "metal/metal299.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "9093A60E9BA7039FE941769C6F73E5A64A4D3904EC3FFB56C51D77AE45EEF14F"
+    },
+    {
+      "relativePath": "metal/metal3.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "A8C75D9475F6D0DD16A6F68C800D37D8910E74F23240D0510E47532239027714"
+    },
+    {
+      "relativePath": "metal/metal304.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "D4640C1EAA6FE9076189FFAE38795607D57C399F278596F2EF2A851C0A7F1669"
+    },
+    {
+      "relativePath": "metal/metal307.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "617A85C765E82F6036997E6204090DFFDA026898EBA70F46E26FCAAFB0DF9CC3"
+    },
+    {
+      "relativePath": "metal/metal308.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "DABDAC91A08EE596961BCA73E03562282A4298EBFFA8477E090B3262F08B3D98"
+    },
+    {
+      "relativePath": "metal/metal311.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "3FC1BDB490635C22909FA7893ACAC3824A50F66262E35F484F67EC609D0E5747"
+    },
+    {
+      "relativePath": "metal/metal313.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "D1027E3400963946DADD07FB36EF43D95C5FD7BB11C72F4FF7E8F1A59E1D9851"
+    },
+    {
+      "relativePath": "metal/metal329.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "DD6C15C4D85FC6EB3BFCDD04D6469C8BC8FB89C891B0DD6F413F4597A0C24572"
+    },
+    {
+      "relativePath": "metal/metal33.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "8A6C01737989C3ABCC5380FB964442823BCC7E7D2145146F9F2600CBF332B1DE"
+    },
+    {
+      "relativePath": "metal/metal345.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C30E1216F6D5FB43A87F80B2B75404E0B62FBCB530E173C646B302299A1CFDFB"
+    },
+    {
+      "relativePath": "metal/metal35.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "B0546D9B6ADCB589DE61B9AC2340BDE30DBCFB2BED0E099D5CAAA682C859398C"
+    },
+    {
+      "relativePath": "metal/metal352.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "4151023E49F4FC4A400DCDF30976AA36702669294BAFD6A7B8F94CD145B47527"
+    },
+    {
+      "relativePath": "metal/metal355.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "FDCA4976B739E7CF49CAC29A4CC8CE0E2F29550928F3CBD3F95BB7060B6AF10B"
+    },
+    {
+      "relativePath": "metal/metal375.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C1C1A94CE0B21B7666E7F3F5592151243A7A2E16F73D3869CAD9B04A5FCFE14A"
+    },
+    {
+      "relativePath": "metal/metal379.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "BFB1F39A72CEBE2BA64CE22AD6F3CC0068DAEA6559745DE2468466C22A3BF639"
+    },
+    {
+      "relativePath": "metal/metal38.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "CF67E6C88793B244BFC3CDF8D6389C475C8641CC4B33BB720D87C8A49FFEFA20"
+    },
+    {
+      "relativePath": "metal/metal381.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "D609CE97E15C2F639D2B01D0EE3D07E30BD099964371C6F2476ACE03AA37B079"
+    },
+    {
+      "relativePath": "metal/metal385.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "A7DF0104BB93AC924AE1117DF3BA3EFDE224CBA388A060DC7846977E69BF5241"
+    },
+    {
+      "relativePath": "metal/metal396.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "C2FB5A8F94B270549083EF270E1B9F3B6570937DB840B6AC4C31A633A8EB2D96"
+    },
+    {
+      "relativePath": "metal/metal4.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "89973FF7D5C5D42652431B11BF86C73C7DAB04FCF49F7742D6F54D65984445BE"
+    },
+    {
+      "relativePath": "metal/metal400.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "1133B997083DCC2D802B01F5B2A8926C3D1E591E25F316BE3530039FB5190348"
+    },
+    {
+      "relativePath": "metal/metal406.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "F17D023B7A7BDCC6AC2C7EA673FA97EE75E5E07906DED6C69E56250ACC0CC633"
+    },
+    {
+      "relativePath": "metal/metal408.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "FA6694A9A54DA63B33DC50079EF9B5AB8E1517DC519BFFBEFC6A44D5F9A569CA"
+    },
+    {
+      "relativePath": "metal/metal42.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "1FE2F89D48CC09373CDD7899C07C090FFEC93BAB339D660066C9FE4D1C430667"
+    },
+    {
+      "relativePath": "metal/metal50.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "83E366A9ABD3D4A450916672B6043699CFCB8C20EA31D0B28CF928E69589CAC6"
+    },
+    {
+      "relativePath": "metal/metal51.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "98BC09CB0C3492A8F5F1952F2CFF644FC4858A7E1842F537A89625B95581CA7C"
+    },
+    {
+      "relativePath": "metal/metal72.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "3406DB8187036CC95EB4E5795CE11926C3F6A287CD0E208DBC01B3A276461D4D"
+    },
+    {
+      "relativePath": "metal/metal73.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "778FF2EA6068A67B89C09444024B5D272AD101F4017CB069EEDA5A0EC5B46556"
+    },
+    {
+      "relativePath": "metal/metal75.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "54F513BB65BDDD2AF0AC28A29960D41B26C72064190F9462704EBC0B4397616F"
+    },
+    {
+      "relativePath": "metal/metal78.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "2E867917DDF0222C4A22A26729372113496B6EEEA690D819FD08EA5D0E34C8F8"
+    },
+    {
+      "relativePath": "metal/metal85.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "8166CB0D443207D381591D3FDC0777A84C282F0E3EB4E1489DFF71E11BD1AA4A"
+    },
+    {
+      "relativePath": "metal/metal95.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "40E84CEAACD80FB905FDEA88465D9BC8EADF725531D479AA614B5279F0F3C0DF"
+    },
+    {
+      "relativePath": "metal/metal98.jpg",
+      "label": "Metal",
+      "split": "train",
+      "sha256": "A4DD81260CCF5DAB859602E0A7CBDE61503E0EFF94F24A358005F4A80BCE009F"
+    },
+    {
+      "relativePath": "metal/metal10.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "2D292A6BED9CA1414AC38F46008CDB9869804ED4E1681D75CD191A5116B70337"
+    },
+    {
+      "relativePath": "metal/metal124.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "162FD7C08FE5F6D50729DA3FE59B8DA398DB2E4616D03CC39D1A8665DA7FAEB4"
+    },
+    {
+      "relativePath": "metal/metal15.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "55E83D54AC204AB3E22135E00968E44A091CA382DC5A0BF9B39EFE9B80B25CA2"
+    },
+    {
+      "relativePath": "metal/metal189.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "9BF8FE2AB0D75150945B673367536E5908FF7DD4C06344CCA36B6F6AD5DE62E4"
+    },
+    {
+      "relativePath": "metal/metal192.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "658BF4DAF9CF82AB9B4F5794946D0BE8DB7C2E0CFD33F1B656BC8BC5B6878D7E"
+    },
+    {
+      "relativePath": "metal/metal220.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "A54FAFD95EA51E34A588DB8BC3C5DF94D24070B023D9A108E733A4F4B1FA3401"
+    },
+    {
+      "relativePath": "metal/metal226.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "D42E4BD40295DA53F363F4F83037E474F9D7D55328FA93503697C0EC90022B16"
+    },
+    {
+      "relativePath": "metal/metal309.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "22D1E8A8AC35FBA47D17FFE47B11C363801E379A2EDE5FE480C8D9394F9AD611"
+    },
+    {
+      "relativePath": "metal/metal374.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "75410C9177B1FF1998F6A73D394CE9C41E5008E5E4A8A854FDC1A831A71684FE"
+    },
+    {
+      "relativePath": "metal/metal398.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "8CBE5ACDFAB8791A3286A60FDE299D9A22FC4FCFB489CD69ACF9458DA69BD849"
+    },
+    {
+      "relativePath": "metal/metal44.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "194ED5721D2846E9C2314FC154FA4EEF33F1CA269D5E4DE497D4C4C99EB61DF4"
+    },
+    {
+      "relativePath": "metal/metal48.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "8CF0C25A3722935900DD455ED58D8D42915C01710C542CADA4D2D877240709D6"
+    },
+    {
+      "relativePath": "metal/metal56.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "F67170A855F5BB923145AF4D90D7D505164B011778D62D72D1A2603DB778ACD8"
+    },
+    {
+      "relativePath": "metal/metal79.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "1DCC0551CB0E8F5BEE5C0BAB9918081916D5F4A9EB6C068E48919543C81AD4B5"
+    },
+    {
+      "relativePath": "metal/metal96.jpg",
+      "label": "Metal",
+      "split": "validation",
+      "sha256": "AEC06E44653C156CF4559B430A06C74FFC65A20F4CE75E38E5C4C737C8390B4E"
+    },
+    {
+      "relativePath": "metal/metal107.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "D8F0DB0DCFF647999334DD6F536CEBF06457E8C8010A681CFBF8145D791EC542"
+    },
+    {
+      "relativePath": "metal/metal122.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "AA2689A72942DAC4D570B77925A5AD0DCB71AC18B83404396DA3356A2F30D02F"
+    },
+    {
+      "relativePath": "metal/metal125.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "6C128E56DE735B5E60EC045ADAC71EC25BB1B5E8B4B04F310E777CAC41206120"
+    },
+    {
+      "relativePath": "metal/metal130.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "6EB2378696940BD88FEA366EEEE2058C5430202561BEC8128C49F1E8C225561E"
+    },
+    {
+      "relativePath": "metal/metal160.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "5D943DDD4A73344E52AAC08690EA1C93CBE1215C70621BBFD9AA13BAF71446DC"
+    },
+    {
+      "relativePath": "metal/metal168.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "761E31A55036BE18318CE7634BA174E17910E707CA5798DEBFD518A4FC1EE57B"
+    },
+    {
+      "relativePath": "metal/metal169.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "738BCAFC5FF2767BFCB75D27A289C86856F7DE7A56DD54F7F0A5DEBD16711998"
+    },
+    {
+      "relativePath": "metal/metal182.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "71C725CEB62D1B259F2AA56272BE8BB3B99828AA683720883967928C7C8965A4"
+    },
+    {
+      "relativePath": "metal/metal183.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "9813406C220078597003594411307C003455D981EDB81AA299D5B993B268685E"
+    },
+    {
+      "relativePath": "metal/metal201.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "4302630B651A017C0C0E98695384F4373F67390A7472FAC5105D388FFA131701"
+    },
+    {
+      "relativePath": "metal/metal230.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "58200416AB0635A386C6C5917C8F9E170DEC6E9266D04C984A0E7E1F2DD69DEA"
+    },
+    {
+      "relativePath": "metal/metal300.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "10A3FC85213FD07E55170AD101EC266CAB908C3FCEE492114A29ABB944943270"
+    },
+    {
+      "relativePath": "metal/metal333.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "BEEFDCCB03A7A0132BD21D50004B775A402A3CAD27972D169DFB4C7322B5F38E"
+    },
+    {
+      "relativePath": "metal/metal335.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "3032A269B17EB35E3AA0D6BB07F57B1D467DE26DF78748AC4669765820C1E99F"
+    },
+    {
+      "relativePath": "metal/metal372.jpg",
+      "label": "Metal",
+      "split": "test",
+      "sha256": "0253BCB2F1B13887013CE924D61FF67F63A02B377AE6EE189541E4D18ACDE7BA"
+    }
+  ]
+}

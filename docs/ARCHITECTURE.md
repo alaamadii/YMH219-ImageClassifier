@@ -29,16 +29,22 @@ ImageClassifier.Tests ──────┘
 - `Tests`, kullanıcı arayüzünden bağımsız davranışları test edecektir.
 - `Core`, Windows Forms'a bağımlı olmayacaktır.
 
-## Planlanan temel tipler
+## Temel tipler
 
-Bu tipler Phase 1'de uygulanmamıştır; sonraki aşamalar için tasarım yönüdür:
+Phase 2'de `ImageClassifier.Training` içinde uygulanan bileşenler:
+
+- `DatasetPreparer`, `DatasetManifestStore`, `DatasetLoader`: doğrulama, SHA-256 deduplication, deterministik stratified split ve manifest
+- `ImageFileValidator`, `CategoryNormalizer`: decode ve kategori doğrulaması
+- `ModelTrainer`, `ModelEvaluator`, `ModelArtifactLoader`: training, test evaluation, serialization ve loading smoke test
+- `DatasetOptions`, `TrainingOptions`: machine-specific path içermeyen CLI yapılandırması
+
+Phase 3 için planlanan uygulama bileşenleri:
 
 - `IImageClassifier`: sınıflandırma soyutlaması
 - `ImageClassifierService`: ML.NET tahmin işlemleri
 - `ImageValidator`: görüntü dosyası doğrulama
 - `ModelLoader`: model dosyasını yükleme ve doğrulama
 - `ModelInput`, `ModelOutput`, `PredictionResult`: veri modelleri
-- `DatasetLoader`, `ModelTrainer`, `ModelEvaluator`: eğitim bileşenleri
 
 ## Tasarım ilkeleri
 
@@ -55,7 +61,11 @@ Gereksiz inheritance eklenmeyecektir. Mimari, sözlü değerlendirmede öğrenci
 
 - `ImageClassifier.App`: `net10.0-windows`
 - Diğer projeler: `net10.0`
-- Phase 1 paketi: `Microsoft.ML` 6.0.0 stable
-- Phase 2 için doğrulanan adaylar: `Microsoft.ML.Vision` ve `Microsoft.ML.ImageAnalytics` 6.0.0
+- `Microsoft.ML` ve `Microsoft.ML.Vision`: 6.0.0
+- `TensorFlow.NET`: 0.100.2
+- `SciSharp.TensorFlow.Redist`: 2.10.0 CPU native runtime
+- `SkiaSharp` ve `SkiaSharp.NativeAssets.Win32`: 3.119.2
 
 Bu seçim, geliştirme makinesinde yalnızca .NET SDK 10.0.402 bulunması, Windows Forms şablonunun çalışması ve ML.NET 6 paketlerinin `.NET Standard 2.0` üzerinden .NET 10 ile uyumlu olması temelinde yapılmıştır.
+
+Training pipeline raw image byte vector → label key mapping → `ImageClassificationTrainer` (`MobilenetV2`) → predicted label value mapping sırasını izler. Model, preprocessing ve label mapping ile birlikte ML.NET ZIP olarak serialize edilir.
