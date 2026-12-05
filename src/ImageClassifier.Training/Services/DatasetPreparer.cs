@@ -1,4 +1,5 @@
 using ImageClassifier.Core;
+using ImageClassifier.Core.Validation;
 using ImageClassifier.Training.Configuration;
 using ImageClassifier.Training.Data;
 
@@ -6,6 +7,8 @@ namespace ImageClassifier.Training.Services;
 
 public sealed class DatasetPreparer
 {
+    private static readonly ImageFileValidator ImageValidator = new();
+
     public DatasetPreparationResult Prepare(DatasetOptions options)
     {
         options.Validate();
@@ -29,13 +32,13 @@ public sealed class DatasetPreparer
             foreach (var path in Directory.EnumerateFiles(categoryDirectory, "*", SearchOption.AllDirectories)
                          .OrderBy(path => path, StringComparer.OrdinalIgnoreCase))
             {
-                if (!ImageFileValidator.IsSupportedExtension(path))
+                if (!ImageValidator.IsSupportedExtension(path))
                 {
                     unsupported++;
                     continue;
                 }
 
-                var validation = ImageFileValidator.Validate(path);
+                var validation = ImageValidator.Validate(path);
                 if (!validation.IsValid)
                 {
                     invalid++;

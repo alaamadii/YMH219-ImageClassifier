@@ -1,102 +1,79 @@
 # YMH219 Image Classifier
 
-YMH 219 Nesne Tabanlı Programlama dersi için C#, Windows Forms ve ML.NET ile geliştirilen eğitim amaçlı görüntü sınıflandırma projesidir. Proje kararı olarak uygulama; `Plastic`, `Paper`, `Glass` ve `Metal` sınıflarını hedefleyen bir **Smart Waste Image Classifier** olacaktır.
+YMH 219 Nesne Tabanlı Programlama dersi için C#, Windows Forms ve ML.NET ile geliştirilen bir **Smart Waste Image Classifier** uygulamasıdır. Uygulama bir atık görüntüsünü `Plastic`, `Paper`, `Glass` veya `Metal` olarak sınıflandırır.
 
-> Durum: Phase 2 tamamlandı: TrashNet hazırlama pipeline'ı, gerçek ML.NET training/evaluation ve doğrulanmış `models/classifier.zip` hazırdır. Windows Forms prediction integration ve son kullanıcı arayüzü henüz uygulanmamıştır.
+> Durum: Phase 3 tamamlandı. Gerçek ML.NET modeli Windows Forms uygulamasına entegre edildi; görüntü seçme, önizleme, tahmin, güven skoru, sınıf skorları ve kullanıcı dostu hata yönetimi çalışmaktadır.
 
-## Teknolojiler ve NuGet paketleri
+## Teknolojiler
 
 - C# / .NET 10 (`net10.0`, Windows Forms için `net10.0-windows`)
 - Windows Forms
 - ML.NET 6.0.0
-  - Phase 1 referansı: `Microsoft.ML` 6.0.0
-  - Training: `Microsoft.ML.Vision` 6.0.0
-  - CPU runtime: `SciSharp.TensorFlow.Redist` 2.10.0 ve `TensorFlow.NET` 0.100.2
+- TensorFlow.NET 0.100.2 ve SciSharp.TensorFlow.Redist 2.10.0 CPU runtime
+- SkiaSharp 3.119.2
 - xUnit
-- Visual Studio 2022 veya üzeri; geliştirme ortamında Visual Studio Community 2026 kullanılmıştır
 
-Kullanılan paket sürümleri proje dosyalarında sabitlenmiştir. `Microsoft.ML.ImageAnalytics` 6.0.0 uyumlu olmakla birlikte uygulanan byte-array pipeline için gerekli olmadığından eklenmemiştir. ML.NET 6 paketleri `.NET Standard 2.0` hedeflediğinden `.NET 10` tarafından kullanılabilir.
+Paket sürümleri proje dosyalarında sabitlenmiştir. `Microsoft.ML.ImageAnalytics` kullanılan byte-array pipeline için gerekli olmadığından eklenmemiştir.
 
-## Kurulum
+## Kurulum ve çalıştırma
 
-1. Windows üzerinde .NET SDK 10.0.402 veya `global.json` ile uyumlu daha yeni bir 10.0 patch sürümü kurun.
-2. Repository'yi klonlayın:
-
-   ```powershell
-   git clone https://github.com/alaamadii/YMH219-ImageClassifier.git
-   cd YMH219-ImageClassifier
-   ```
-
-3. Paketleri geri yükleyin:
-
-   ```powershell
-   dotnet restore
-   ```
-
-## Derleme ve çalıştırma
+Windows üzerinde `global.json` ile uyumlu .NET 10 SDK kurulu olmalıdır.
 
 ```powershell
-dotnet build --configuration Release
+git clone https://github.com/alaamadii/YMH219-ImageClassifier.git
+cd YMH219-ImageClassifier
+dotnet restore YMH219-ImageClassifier.sln
+dotnet build YMH219-ImageClassifier.sln --configuration Release
 dotnet run --project src/ImageClassifier.App/ImageClassifier.App.csproj
-dotnet test --configuration Release
 ```
 
-Phase 1 uygulaması yalnızca derlenebilir Windows Forms iskeletidir; henüz gerçek sınıflandırma yapmaz.
-
-Training araçları için temel komutlar:
+Testleri çalıştırmak için:
 
 ```powershell
-dotnet run --project src/ImageClassifier.Training -- runtime-smoke
-dotnet run --project src/ImageClassifier.Training -- prepare --dataset dataset/raw/trashnet/dataset-resized
-dotnet run --project src/ImageClassifier.Training -- train --dataset dataset/raw/trashnet/dataset-resized
-dotnet run --project src/ImageClassifier.Training -- evaluate --model models/classifier.zip --dataset dataset/raw/trashnet/dataset-resized
+dotnet test YMH219-ImageClassifier.sln --configuration Release
 ```
 
-## Temel özellikler
+Uygulama derlenirken `models/classifier.zip` ve `models/model-info.json`, uygulama çıktısındaki `Models/` dizinine kopyalanır. Modeli yeniden eğitmek uygulamayı çalıştırmak için gerekli değildir.
 
-Planlanan zorunlu özellikler:
+## Kullanım
+
+1. **Görüntü Seç** ile bir `.jpg`, `.jpeg` veya `.png` dosyası seçin.
+2. Görüntüyü önizleme alanında kontrol edin.
+3. **Tahmin Et** düğmesine basın.
+4. Tahmin edilen kategori, güven skoru, inference süresi ve bütün sınıf skorlarını inceleyin.
+5. **Temizle** ile seçimi ve sonucu sıfırlayın.
+
+Ayrıntılı kullanım ve hata mesajları için [Kullanıcı Rehberi](docs/USER_GUIDE.md) dosyasına bakın.
+
+## Uygulanan özellikler
 
 - Kullanıcının cihazından görüntü seçmesi
-- Seçilen görüntünün `PictureBox` içinde gösterilmesi
-- Eğitilmiş ML.NET modeliyle tahmin
-- Tahmin edilen etiketin ve mümkünse güven skorunun gösterilmesi
-- Geçersiz görüntü ve eksik/geçersiz model hatalarının yönetilmesi
+- Seçilen görüntünün `PictureBox` içinde, en-boy oranı korunarak gösterilmesi
+- Eğitilmiş ML.NET modeliyle gerçek tahmin
+- Tahmin etiketi, güven skoru, inference süresi ve dört sınıf skorunun gösterilmesi
+- Eksik/bozuk görüntü ve eksik/geçersiz model hatalarının yönetilmesi
+- Tahmin sırasında arayüzün kilitlenmemesi ve yinelenen tahminlerin engellenmesi
+- Model dosyasının çalışma dizininden bağımsız bulunması
 
-Planlanan proje geliştirmeleri:
+Batch Classification ve CSV Export isteğe bağlı özelliklerdir ve uygulanmamıştır.
 
-- Dört atık sınıfı
-- Tüm sınıfların skorları
-- Batch Classification
-- CSV sonuç dışa aktarma
+## Doğrulanan sonuçlar
 
-Bu özellikler Phase 1 kapsamında tamamlanmış kabul edilmez.
+- Model test metriği: Micro Accuracy `0,85`, Macro Accuracy `0,85`, Log Loss `0,4327`
+- Phase 3 manuel UI doğrulaması: gerçek bir görüntü için `Glass`, `%93,2` güven ve `23,1 ms` inference
+- Otomatik testler; gerçek model yükleme/tahmin, skor aralığı, tekrar kullanım, eksik/geçersiz model ve geçersiz görüntü senaryolarını kapsar.
 
-## Ekran görüntüleri
+## Veri seti
 
-Ödev tesliminde çalışan uygulamaya ait en az iki gerçek ekran görüntüsü burada yer alacaktır. Phase 1'de nihai arayüz bulunmadığı için sahte veya temsili ekran görüntüsü eklenmemiştir.
+MIT lisanslı TrashNet kullanılmıştır. Dört hedef sınıftan dengeli 400 görüntü; sınıf başına 70 train, 15 validation ve 15 test olacak şekilde ayrılmıştır. Raw görüntüler Git'e eklenmez; yeniden üretilebilir manifest repository'de tutulur. Ayrıntılar için [Veri Seti](docs/DATASET.md) dosyasına bakın.
 
-## Veri seti bilgisi
+## Bilinen sınırlamalar
 
-MIT lisanslı TrashNet seçilmiştir. Dört hedef sınıftan dengeli 400 görüntü kullanılır: sınıf başına 70 train, 15 validation ve 15 test. Raw görüntüler Git'e eklenmez; yeniden üretilebilir manifest repository'de tutulur. Ayrıntılar için [docs/DATASET.md](docs/DATASET.md) dosyasına bakın.
-
-## Eğitim ortamı
-
-- İşletim sistemi: Windows 10.0.22631, x64
-- .NET SDK: 10.0.402
-- ML.NET: 6.0.0
-- GPU: NVIDIA GeForce RTX 3050 Laptop GPU, 4 GB VRAM
-- CUDA Toolkit: Kurulu değil (`nvcc` bulunamadı)
-- İlk yaklaşım: CPU tabanlı eğitim
-
-Gerçek eğitim süresi, kullanılan işlemci, bellek, model mimarisi ve metrikler ancak model eğitildikten sonra kaydedilecektir. Sonuçlar uydurulmayacaktır.
-
-## Bilinen sınırlamalar ve geliştirme notları
-
-- TrashNet kontrollü arka plan görüntülerinden oluştuğu için gerçek yaşam görüntülerinde domain shift beklenir.
-- Son Windows Forms arayüzü henüz tasarlanmadı.
-- GPU eğitimi seçilmedi. Algılanan GPU 4 GB VRAM'e sahip ve CUDA Toolkit kurulu değil.
-- Windows Forms model entegrasyonu Phase 3'e bırakılmıştır.
-- Gerçek test sonucu: Micro Accuracy 0,85; Macro Accuracy 0,85; Log Loss 0,4327. Ayrıntılar `docs/MODEL_EVALUATION.md` içindedir.
+- TrashNet kontrollü arka plan görüntülerinden oluştuğu için gerçek yaşam görüntülerinde domain shift görülebilir.
+- Güven skoru, modelin göreli tahmin skorudur; gerçek dünyada kesinlik garantisi değildir.
+- Eğitim ve inference CPU tabanlıdır.
+- Farklı bir bilgisayarda son kullanıcı doğrulaması henüz yapılmamıştır.
+- Nihai teslim ekran görüntüleri ve öğrenci bilgileri Phase 5'te tamamlanacaktır.
 
 ## Öğrenci bilgileri
 
@@ -107,8 +84,9 @@ Gerçek eğitim süresi, kullanılan işlemci, bellek, model mimarisi ve metrikl
 
 - [Gereksinimler](docs/REQUIREMENTS.md)
 - [Mimari](docs/ARCHITECTURE.md)
-- [Veri seti](docs/DATASET.md)
-- [Model eğitimi](docs/MODEL_TRAINING.md)
-- [Model değerlendirmesi](docs/MODEL_EVALUATION.md)
-- [Geliştirme planı](docs/DEVELOPMENT_PLAN.md)
-- [Teslim kontrol listesi](docs/SUBMISSION_CHECKLIST.md)
+- [Kullanıcı Rehberi](docs/USER_GUIDE.md)
+- [Veri Seti](docs/DATASET.md)
+- [Model Eğitimi](docs/MODEL_TRAINING.md)
+- [Model Değerlendirmesi](docs/MODEL_EVALUATION.md)
+- [Geliştirme Planı](docs/DEVELOPMENT_PLAN.md)
+- [Teslim Kontrol Listesi](docs/SUBMISSION_CHECKLIST.md)

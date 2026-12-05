@@ -1,4 +1,5 @@
 using ImageClassifier.Core;
+using ImageClassifier.Core.Validation;
 using ImageClassifier.Training.Data;
 using ImageClassifier.Training.Services;
 
@@ -6,6 +7,8 @@ namespace ImageClassifier.Training.MachineLearning;
 
 public static class DatasetLoader
 {
+    private static readonly ImageFileValidator ImageValidator = new();
+
     public static List<ModelInput> LoadRows(DatasetManifest manifest, DatasetSplit split, string datasetRoot)
     {
         var categoryOrder = ProjectInfo.PlannedCategories.ToArray();
@@ -19,7 +22,7 @@ public static class DatasetLoader
                 var path = Path.GetFullPath(Path.Combine(datasetRoot, entry.RelativePath));
                 if (!path.StartsWith(root, StringComparison.OrdinalIgnoreCase))
                     throw new InvalidDataException($"Manifest yolu dataset dışına çıkıyor: {entry.RelativePath}");
-                if (!ImageFileValidator.Validate(path).IsValid)
+                if (!ImageValidator.Validate(path).IsValid)
                     throw new InvalidDataException($"Manifest görüntüsü okunamadı: {entry.RelativePath}");
                 if (!FileHashCalculator.CalculateSha256(path).Equals(entry.Sha256, StringComparison.OrdinalIgnoreCase))
                     throw new InvalidDataException($"Manifest hash uyuşmazlığı: {entry.RelativePath}");
