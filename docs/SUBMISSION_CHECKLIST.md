@@ -10,6 +10,7 @@ Bir madde yalnızca uygulanıp doğrulandıktan sonra işaretlenir.
 - [x] Paket sürümleri sabitlenmiş
 - [x] Release restore, build ve test başarılı
 - [x] Windows pull request CI workflow'u mevcut
+- [x] Windows CI restore/build/test run'ı GitHub üzerinde başarılı
 
 ## Model ve temel uygulama
 

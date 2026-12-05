@@ -77,7 +77,13 @@ Bu yalnızca isolated-directory validation'dır; farklı bir fiziksel bilgisayar
 
 ## GitHub Actions
 
-`.github/workflows/windows-ci.yml` eklendi. Workflow, pull request açılıp GitHub tarafından çalıştırıldıktan sonra bu bölüm gerçek run sonucu ve linkiyle güncellenecektir.
+`.github/workflows/windows-ci.yml` PR #4 üzerinde GitHub-hosted `windows-latest` runner ile çalıştı.
+
+- Run: [Windows CI #47556747881](https://github.com/alaamadii/YMH219-ImageClassifier/actions/runs/47556747881)
+- Job: `build-and-test`
+- Sonuç: başarılı
+- Süre: 58 saniye
+- Başarılı steps: checkout, .NET SDK install, restore, Release build ve Release test
 
 ## Final exact verification
 
