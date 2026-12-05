@@ -8,6 +8,12 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.ML" Version="6.0.0" />
+    <PackageReference Include="Microsoft.ML.TensorFlow" Version="6.0.0" />
+    <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
+    <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.10.0" />
+    <PackageReference Include="SkiaSharp" Version="3.119.2" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="3.119.2" />
+    <PackageReference Include="TensorFlow.NET" Version="0.100.2" />
   </ItemGroup>
 
 </Project>

@@ -2,6 +2,7 @@ using ImageClassifier.Training.Configuration;
 using ImageClassifier.Training.Data;
 using ImageClassifier.Training.MachineLearning;
 using ImageClassifier.Training.Services;
+using ImageClassifier.Core.Validation;
 using Microsoft.ML;
 using SkiaSharp;
 
@@ -14,23 +15,24 @@ public sealed class DatasetPipelineTests
     [InlineData("sample.JPEG")]
     [InlineData("sample.png")]
     public void Supported_image_extensions_are_accepted(string path) =>
-        Assert.True(ImageFileValidator.IsSupportedExtension(path));
+        Assert.True(new ImageFileValidator().IsSupportedExtension(path));
 
     [Theory]
     [InlineData("sample.gif")]
     [InlineData("sample.txt")]
     [InlineData("sample")]
     public void Unsupported_image_extensions_are_rejected(string path) =>
-        Assert.False(ImageFileValidator.IsSupportedExtension(path));
+        Assert.False(new ImageFileValidator().IsSupportedExtension(path));
 
     [Fact]
     public void Missing_and_corrupted_images_are_rejected()
     {
         using var fixture = new TemporaryDataset();
-        Assert.False(ImageFileValidator.Validate(Path.Combine(fixture.Root, "missing.jpg")).IsValid);
+        var validator = new ImageFileValidator();
+        Assert.False(validator.Validate(Path.Combine(fixture.Root, "missing.jpg")).IsValid);
         var corrupt = Path.Combine(fixture.Root, "corrupt.jpg");
         File.WriteAllText(corrupt, "not an image");
-        Assert.False(ImageFileValidator.Validate(corrupt).IsValid);
+        Assert.False(validator.Validate(corrupt).IsValid);
     }
 
     [Theory]
