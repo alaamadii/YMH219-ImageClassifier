@@ -5,13 +5,13 @@
 ```text
 YMH219-ImageClassifier.sln
 ├── src/
-│   ├── ImageClassifier.App/       Windows Forms sunum katmanı
-│   ├── ImageClassifier.Core/      Modeller, sözleşmeler ve uygulama servisleri
-│   └── ImageClassifier.Training/  Tekrar üretilebilir eğitim konsol uygulaması
+│   ├── ImageClassifier.App/       Windows Forms sunum ve etkileşim katmanı
+│   ├── ImageClassifier.Core/      Tahmin modelleri, sözleşmeler ve servisler
+│   └── ImageClassifier.Training/  Veri hazırlama, eğitim ve değerlendirme CLI
 ├── tests/
 │   └── ImageClassifier.Tests/     Otomatik testler
-├── dataset/                       Veri seti edinme ve hazırlama dokümantasyonu
-├── models/                        Eğitilmiş model teslim bilgisi
+├── dataset/                       Veri seti dokümantasyonu ve manifest
+├── models/                        Eğitilmiş model ve metadata
 ├── samples/                       Lisansı uygun örnek görüntüler
 └── docs/                          Proje dokümantasyonu
 ```
@@ -24,48 +24,66 @@ ImageClassifier.Training ───┼──> ImageClassifier.Core
 ImageClassifier.Tests ──────┘
 ```
 
-- `App`, `Core` üzerinden servislerle çalışacak; Form event handler'larında iş mantığı bulunmayacaktır.
-- `Training`, veri hazırlama, eğitim, değerlendirme ve model kaydetme işlemlerini yürütecektir.
-- `Tests`, kullanıcı arayüzünden bağımsız davranışları test edecektir.
-- `Core`, Windows Forms'a bağımlı olmayacaktır.
+`Core`, Windows Forms'a bağımlı değildir. `App` kullanıcı etkileşimini yürütür; `Training` veri hazırlama/eğitim araçlarını içerir; `Tests` arayüzden bağımsız davranışları doğrular.
+
+## Tahmin akışı
+
+```text
+Görüntü seçimi
+  → ImageFileValidator
+  → önizleme ve seçim durumu
+  → ClassificationController
+  → ImageClassifierService
+  → ML.NET PredictionEngine
+  → PredictionResult
+  → etiket, güven, süre ve sınıf skorları
+```
+
+- `ModelPathResolver`, model yolunu uygulamanın çalıştırıldığı dizinden bağımsız olarak çözer.
+- `ImageClassifierService`, modeli bir kez yükler ve tekrar kullanır.
+- `PredictionEngine` thread-safe olmadığından tahmin erişimi kilit ile korunur.
+- `ClassificationController`, Form event handler'ları ile Core servisi arasındaki uygulama akışını yönetir.
+- Form, tahmini arka planda çalıştırarak UI thread'ini serbest bırakır ve işlem sırasında yinelenen tıklamaları engeller.
+- Önizleme için görüntü kopyalanır; kaynak dosya kilitli bırakılmaz.
 
 ## Temel tipler
 
-Phase 2'de `ImageClassifier.Training` içinde uygulanan bileşenler:
+### Core
+
+- `IImageClassifier`, `ImageClassifierService`: tahmin sözleşmesi ve ML.NET implementasyonu
+- `IImageFileValidator`, `ImageFileValidator`: JPG/JPEG/PNG uzantı, varlık, boyut ve decode doğrulaması
+- `ModelPathResolver`: dağıtılmış modelin güvenilir biçimde bulunması
+- `PredictionInput`, `PredictionOutput`: ML.NET şema tipleri
+- `PredictionResult`, `ClassScore`: UI'dan bağımsız sonuç modelleri
+- `ModelLoadException`, `ImagePredictionException`: anlaşılır hata sınırları
+
+### App
+
+- `ClassificationController`: seçili dosya, doğrulama ve asenkron tahmin koordinasyonu
+- `Form1`: Windows Forms kontrolleri, durum mesajları ve sonuç gösterimi
+
+### Training
 
 - `DatasetPreparer`, `DatasetManifestStore`, `DatasetLoader`: doğrulama, SHA-256 deduplication, deterministik stratified split ve manifest
-- `ImageFileValidator`, `CategoryNormalizer`: decode ve kategori doğrulaması
 - `ModelTrainer`, `ModelEvaluator`, `ModelArtifactLoader`: training, test evaluation, serialization ve loading smoke test
-- `DatasetOptions`, `TrainingOptions`: machine-specific path içermeyen CLI yapılandırması
 
-Phase 3 için planlanan uygulama bileşenleri:
+## Model ve skor eşlemesi
 
-- `IImageClassifier`: sınıflandırma soyutlaması
-- `ImageClassifierService`: ML.NET tahmin işlemleri
-- `ImageValidator`: görüntü dosyası doğrulama
-- `ModelLoader`: model dosyasını yükleme ve doğrulama
-- `ModelInput`, `ModelOutput`, `PredictionResult`: veri modelleri
+Model; preprocessing, label key mapping ve sınıflandırıcıyı tek bir ML.NET ZIP artifact'i içinde taşır. Servis skor etiketlerini model şemasındaki `SlotNames` metadata'sından okur. Metadata bulunamazsa yalnızca bu proje modeline ait belgelenmiş sıra (`Glass`, `Metal`, `Paper`, `Plastic`) kullanılır. Tahmin etiketi dört planlı kategoriden biri değilse sonuç reddedilir.
 
-## Tasarım ilkeleri
+## Hata yönetimi
 
-- Encapsulation
-- Abstraction
-- Composition
-- Single Responsibility
-- Separation of Concerns
-- Açık hata yönetimi
+- Eksik veya açılamayan model, uygulama başlangıcında kullanıcıya bildirilir; pencere yine açılır ancak tahmin devre dışıdır.
+- Eksik, boş, desteklenmeyen veya decode edilemeyen görüntü tahminden önce reddedilir.
+- Beklenmeyen ML.NET hataları kullanıcıya teknik stack trace yerine Türkçe bir mesajla iletilir.
 
-Gereksiz inheritance eklenmeyecektir. Mimari, sözlü değerlendirmede öğrencinin açıklayabileceği kadar açık tutulacaktır.
-
-## Teknoloji kararı
+## Teknoloji kararları
 
 - `ImageClassifier.App`: `net10.0-windows`
 - Diğer projeler: `net10.0`
-- `Microsoft.ML` ve `Microsoft.ML.Vision`: 6.0.0
+- `Microsoft.ML`, `Microsoft.ML.Vision`, `Microsoft.ML.TensorFlow`: 6.0.0
 - `TensorFlow.NET`: 0.100.2
-- `SciSharp.TensorFlow.Redist`: 2.10.0 CPU native runtime
+- `SciSharp.TensorFlow.Redist`: 2.10.0
 - `SkiaSharp` ve `SkiaSharp.NativeAssets.Win32`: 3.119.2
 
-Bu seçim, geliştirme makinesinde yalnızca .NET SDK 10.0.402 bulunması, Windows Forms şablonunun çalışması ve ML.NET 6 paketlerinin `.NET Standard 2.0` üzerinden .NET 10 ile uyumlu olması temelinde yapılmıştır.
-
-Training pipeline raw image byte vector → label key mapping → `ImageClassificationTrainer` (`MobilenetV2`) → predicted label value mapping sırasını izler. Model, preprocessing ve label mapping ile birlikte ML.NET ZIP olarak serialize edilir.
+Inference için gerekli native/runtime bağımlılıkları `Core` projesinde tutulur; böylece yalnızca Training'e dolaylı biçimde bağımlı kalmadan App çıktısına kopyalanırlar.

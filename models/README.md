@@ -1,11 +1,11 @@
 # Models
 
-`classifier.zip`, ML.NET pipeline ve label mapping'i birlikte taşıyan model artifact'idir. `model-info.json`; model checksum'ı, boyutu, paket/dataset bilgileri, eğitim parametreleri ve gerçek test metriklerini içerir.
-
-Phase 2 artifact'i repository'de izlenir; 22.772.136 byte ile GitHub'ın tek dosya sınırının güvenli biçimde altındadır.
+`classifier.zip`, ML.NET preprocessing pipeline'ını, label mapping'i ve eğitilmiş modeli birlikte taşıyan artifact'tir. `model-info.json`; checksum, boyut, paket/dataset bilgileri, eğitim parametreleri ve gerçek test metriklerini içerir.
 
 - Dosya: `models/classifier.zip`
+- Boyut: 22.772.136 byte
 - SHA-256: `95D20E26A63330E169BF07C813CDA25CCD57CC19B1ABFB0FADC18D022DEA7022`
-- Model version: 1.0.0
+- Model version: `1.0.0`
+- Sınıflar: `Glass`, `Metal`, `Paper`, `Plastic`
 
-Klonlama sonrasında normal Git checkout model dosyasını da getirir; yeniden eğitim gerekmez. Ayrıntılı gerçek metadata `model-info.json` içindedir. Windows Forms entegrasyonu Phase 3 kapsamındadır.
+Normal Git checkout model dosyasını da getirir; uygulamayı kullanmak için yeniden eğitim gerekmez. Build sırasında model ve metadata, Windows Forms çıktı dizinindeki `Models/` klasörüne kopyalanır. Uygulama bu kopyayı çalışma dizininden bağımsız olarak bulur.
