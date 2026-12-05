@@ -4,6 +4,15 @@
     <ProjectReference Include="..\ImageClassifier.Core\ImageClassifier.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="..\..\models\classifier.zip" Link="Models\classifier.zip">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\..\models\model-info.json" Link="Models\model-info.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows</TargetFramework>
