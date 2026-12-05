@@ -9,6 +9,7 @@ Bir madde yalnızca uygulanıp doğrulandıktan sonra işaretlenir.
 - [x] `.gitignore` ve solution/proje yapısı mevcut
 - [x] Paket sürümleri sabitlenmiş
 - [x] Release restore, build ve test başarılı
+- [x] Windows pull request CI workflow'u mevcut
 
 ## Model ve temel uygulama
 
@@ -23,12 +24,15 @@ Bir madde yalnızca uygulanıp doğrulandıktan sonra işaretlenir.
 - [x] Eksik/geçersiz model hataları yönetiliyor
 - [x] Gerçek model yükleme ve tahmin otomatik testlerle doğrulandı
 - [x] Uygulama başlangıcı ve gerçek görüntü tahmini manuel doğrulandı
+- [x] Controller state, cancellation, concurrency, disposal ve preview file-lock davranışları test edildi
+- [x] Windows x64 framework-dependent publish izole dizinde doğrulandı
 
 ## Dokümantasyon ve teslim
 
 - [x] Dataset kaynağı, lisansı, sınıf dağılımı ve split yöntemi belgelendi
 - [x] CPU/GPU, eğitim ortamı ve gerçek model metrikleri belgelendi
 - [x] Kullanıcı rehberi ve mimari dokümantasyonu mevcut
+- [x] Test planı ve gerçek QA raporu mevcut
 - [ ] README'nin resmi teslim başlıkları son kez kontrol edildi
 - [ ] En az iki gerçek ekran görüntüsü repository'ye eklendi
 - [ ] Öğrenci adı ve numarası dolduruldu

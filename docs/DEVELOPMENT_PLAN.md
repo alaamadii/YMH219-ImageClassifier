@@ -31,11 +31,15 @@ Son teslim tarihi: **6 Aralık 2026**.
 
 ## Phase 4 — Quality Assurance and Optional Scope Review
 
-- [ ] Kullanıcı akışları için ek UI/manual test matrisi uygula
-- [ ] Release paketini temiz bir makinede doğrula
-- [ ] Erişilebilirlik, DPI ve uzun dosya adı senaryolarını son kez incele
-- [ ] Batch Classification gerekip gerekmediğine karar ver (optional)
-- [ ] CSV Export gerekip gerekmediğine karar ver (optional)
+- [x] Controller, validator, concurrency, disposal ve resource testlerini genişlet
+- [x] Gerçek modelle tekrar ve eşzamanlı prediction davranışını doğrula
+- [x] Gerçek Windows Forms UI üzerinde startup, prediction, scores, reset ve missing-model smoke testlerini uygula
+- [x] Framework-dependent Windows x64 publish çıktısını izole dizinde doğrula
+- [x] Windows tabanlı GitHub Actions workflow'u ekle
+- [x] Batch Classification özelliğini bu teslim için kapsam dışında tut (optional)
+- [x] CSV Export özelliğini bu teslim için kapsam dışında tut (optional)
+- [ ] Çoklu DPI ölçeklerinde insan tarafından görsel doğrulama yap
+- [ ] Release paketini fiziksel olarak farklı/temiz bir bilgisayarda doğrula
 
 ## Phase 5 — Documentation and Submission
 

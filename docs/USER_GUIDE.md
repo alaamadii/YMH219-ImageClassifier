@@ -12,6 +12,18 @@ dotnet run --project src/ImageClassifier.App/ImageClassifier.App.csproj
 
 Build, `models/classifier.zip` dosyasını uygulama çıktısındaki `Models/classifier.zip` konumuna kopyalar. Model bulunamaz veya açılamazsa pencere açılır, durum çubuğunda hata gösterilir ve tahmin düğmesi kullanılamaz.
 
+Windows x64 için framework-dependent publish almak istenirse:
+
+```powershell
+dotnet publish src/ImageClassifier.App/ImageClassifier.App.csproj `
+  --configuration Release `
+  --runtime win-x64 `
+  --self-contained false `
+  --output <GEÇİCİ_PUBLISH_DİZİNİ>
+```
+
+Publish çıktısı .NET 10 Desktop Runtime kurulu bir Windows x64 sistem gerektirir. `Models/` dizini uygulama dosyalarıyla birlikte taşınmalıdır.
+
 ## Görüntü sınıflandırma
 
 1. **Görüntü Seç** düğmesine basın.
@@ -47,5 +59,7 @@ Phase 3 manuel testinde gerçek bir görüntü başarıyla sınıflandırılmı�
 - Sonuç: `Glass`
 - Güven: `%93,2`
 - Inference: `23,1 ms`
+
+Phase 4 izole publish testinde uygulama `%TEMP%` working directory üzerinden açılmış ve model bağımsız biçimde bulunmuştur. Cold-start içeren UI testinde `Glass`, `%93,2` ve `789,0 ms` gözlenmiştir. Bu süre donanım, cache ve ilk model çalıştırmasına göre değişebilir.
 
 Batch Classification ve CSV Export resmi isteğe bağlı özelliklerdir; bu sürümde bulunmaz.
