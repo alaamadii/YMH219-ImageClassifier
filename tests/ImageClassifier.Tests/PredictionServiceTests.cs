@@ -73,6 +73,33 @@ public sealed class PredictionServiceTests : IClassFixture<RealModelFixture>
     }
 
     [Fact]
+    public async Task Concurrent_predictions_remain_usable()
+    {
+        using var temporary = new TemporaryFiles();
+        var imagePath = Path.Combine(temporary.Root, "concurrent.png");
+        WriteImage(imagePath, new SKColor(80, 140, 200));
+
+        var predictions = await Task.WhenAll(Enumerable.Range(0, 3)
+            .Select(_ => Task.Run(() => _fixture.Classifier.Predict(imagePath))));
+
+        Assert.All(predictions, result =>
+            Assert.Contains(result.PredictedCategory, ProjectInfo.PlannedCategories));
+    }
+
+    [Fact]
+    public void Disposed_classifier_rejects_prediction()
+    {
+        using var temporary = new TemporaryFiles();
+        var imagePath = Path.Combine(temporary.Root, "sample.png");
+        WriteImage(imagePath, new SKColor(20, 40, 60));
+        var modelPath = Path.Combine(FindRepositoryRoot(), "models", "classifier.zip");
+        var classifier = new ImageClassifierService(modelPath);
+        classifier.Dispose();
+
+        Assert.Throws<ObjectDisposedException>(() => classifier.Predict(imagePath));
+    }
+
+    [Fact]
     public void Image_deleted_before_prediction_is_rejected()
     {
         using var temporary = new TemporaryFiles();
@@ -106,6 +133,19 @@ public sealed class PredictionServiceTests : IClassFixture<RealModelFixture>
         using var data = image.Encode(format, 95);
         using var stream = File.Create(path);
         data.SaveTo(stream);
+    }
+
+    private static string FindRepositoryRoot()
+    {
+        var directory = new DirectoryInfo(AppContext.BaseDirectory);
+        while (directory is not null)
+        {
+            if (File.Exists(Path.Combine(directory.FullName, "YMH219-ImageClassifier.sln")))
+                return directory.FullName;
+            directory = directory.Parent;
+        }
+
+        throw new DirectoryNotFoundException("Repository root bulunamadı.");
     }
 
     private sealed class TemporaryFiles : IDisposable

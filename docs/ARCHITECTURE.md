@@ -42,7 +42,9 @@ Görüntü seçimi
 - `ModelPathResolver`, model yolunu uygulamanın çalıştırıldığı dizinden bağımsız olarak çözer.
 - `ImageClassifierService`, modeli bir kez yükler ve tekrar kullanır.
 - `PredictionEngine` thread-safe olmadığından tahmin erişimi kilit ile korunur.
+- `Dispose`, aynı kilidi kullanır; in-flight prediction ile model kaynağının serbest bırakılması yarışmaz.
 - `ClassificationController`, Form event handler'ları ile Core servisi arasındaki uygulama akışını yönetir.
+- Controller tahmin başında seçili yolun snapshot'ını alır; daha sonraki state değişimleri çalışan tahminin girdisini değiştirmez.
 - Form, tahmini arka planda çalıştırarak UI thread'ini serbest bırakır ve işlem sırasında yinelenen tıklamaları engeller.
 - Önizleme için görüntü kopyalanır; kaynak dosya kilitli bırakılmaz.
 
@@ -87,3 +89,10 @@ Model; preprocessing, label key mapping ve sınıflandırıcıyı tek bir ML.NET
 - `SkiaSharp` ve `SkiaSharp.NativeAssets.Win32`: 3.119.2
 
 Inference için gerekli native/runtime bağımlılıkları `Core` projesinde tutulur; böylece yalnızca Training'e dolaylı biçimde bağımlı kalmadan App çıktısına kopyalanırlar.
+
+## Test ve CI mimarisi
+
+- `ImageClassifier.Tests`, controller testleri için `net10.0-windows` hedefler ve `App`, `Core`, `Training` projelerine referans verir.
+- Controller testlerinde fake classifier/validator kullanılabilir; inference testlerinde repository'deki gerçek `models/classifier.zip` kullanılır.
+- Preview resource testi, kaynak dosyanın özel erişimle yeniden açılabildiğini doğrular.
+- `.github/workflows/windows-ci.yml`, `windows-latest` üzerinde restore, Release build ve Release test çalıştırır; dataset indirme veya model training yapmaz.

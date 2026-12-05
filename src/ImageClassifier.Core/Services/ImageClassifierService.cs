@@ -47,13 +47,17 @@ public sealed class ImageClassifierService : IImageClassifier, IDisposable
 
         try
         {
+            var imageBytes = File.ReadAllBytes(imagePath);
             PredictionOutput output;
-            var timer = Stopwatch.StartNew();
+            TimeSpan inferenceDuration;
             lock (_predictionLock)
             {
-                output = _predictionEngine.Predict(new PredictionInput { Image = File.ReadAllBytes(imagePath) });
+                ObjectDisposedException.ThrowIf(_disposed, this);
+                var timer = Stopwatch.StartNew();
+                output = _predictionEngine.Predict(new PredictionInput { Image = imageBytes });
+                timer.Stop();
+                inferenceDuration = timer.Elapsed;
             }
-            timer.Stop();
 
             if (!ProjectInfo.PlannedCategories.Contains(output.PredictedLabelValue, StringComparer.Ordinal))
                 throw new InvalidDataException("Model beklenmeyen bir kategori üretti.");
@@ -64,7 +68,7 @@ public sealed class ImageClassifierService : IImageClassifier, IDisposable
                 ? predictedScore
                 : null;
 
-            return new(output.PredictedLabelValue, confidence, scores, timer.Elapsed);
+            return new(output.PredictedLabelValue, confidence, scores, inferenceDuration);
         }
         catch (Exception exception) when (exception is not ArgumentException and not ObjectDisposedException)
         {
@@ -74,10 +78,13 @@ public sealed class ImageClassifierService : IImageClassifier, IDisposable
 
     public void Dispose()
     {
-        if (_disposed)
-            return;
-        _predictionEngine.Dispose();
-        _disposed = true;
+        lock (_predictionLock)
+        {
+            if (_disposed)
+                return;
+            _predictionEngine.Dispose();
+            _disposed = true;
+        }
     }
 
     private IReadOnlyList<ClassScore> MapScores(IReadOnlyList<float> values)
