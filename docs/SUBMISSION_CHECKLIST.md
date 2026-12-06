@@ -34,11 +34,19 @@ Bir madde yalnızca uygulanıp doğrulandıktan sonra işaretlenir.
 - [x] CPU/GPU, eğitim ortamı ve gerçek model metrikleri belgelendi
 - [x] Kullanıcı rehberi ve mimari dokümantasyonu mevcut
 - [x] Test planı ve gerçek QA raporu mevcut
-- [ ] README'nin resmi teslim başlıkları son kez kontrol edildi
-- [ ] En az iki gerçek ekran görüntüsü repository'ye eklendi
+- [x] README'nin resmi teslim başlıkları son kez kontrol edildi
+- [x] En az iki gerçek ekran görüntüsü repository'ye eklendi
 - [ ] Öğrenci adı ve numarası dolduruldu
-- [ ] Proje farklı/temiz bir bilgisayarda denendi
-- [ ] Commit geçmişi ve açık pull request'ler son kez kontrol edildi
-- [ ] Repository GitHub profilinde görünür
+- [x] Remote Phase 5 branch aynı makinede clean clone edilip restore/build/test/run doğrulandı
+- [ ] Proje fiziksel olarak farklı bir bilgisayarda denendi
+- [x] Commit geçmişi ve açık pull request'ler son kez kontrol edildi
+- [x] Repository GitHub profilinde public olarak görünür
 - [ ] GitHub profil/repository bağlantısı Classroom'a gönderildi
 - [ ] Teslim 6 Aralık 2026'dan önce tamamlandı
+
+## Bilinen teslim blocker'ları
+
+- Öğrenci adı ve numarası henüz sağlanmadı.
+- Phase 5 pull request merge edilmedi.
+- Classroom gönderimi yalnızca kullanıcı tarafından tamamlanabilir.
+- Aynı makinede clean-clone doğrulaması farklı bilgisayar testi sayılmaz.

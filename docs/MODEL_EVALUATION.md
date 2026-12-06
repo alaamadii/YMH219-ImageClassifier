@@ -50,4 +50,4 @@ Satırlar gerçek, sütunlar tahmin edilen sınıftır.
 
 En düşük recall `Metal` sınıfında görülmüştür (0,7333); dört metal görüntüsü Plastic veya Glass olarak tahmin edilmiştir. Split dengeli, exact duplicate içermiyor ve bozuk görüntü bulunmuyor. Validation accuracy 10 epoch sonunda yaklaşık 0,8667 iken test accuracy 0,85'tir; bu sonuçlar yeniden eğitim gerektiren açık bir pipeline hatası göstermediğinden sırf metriği yükseltmek için tekrar eğitim yapılmamıştır.
 
-Model loading smoke test gerçek bir test görüntüsünde başarıyla çalışmış ve `Plastic` tahmini üretmiştir. Windows Forms entegrasyonu henüz yapılmamıştır.
+Model loading smoke test gerçek bir test görüntüsünde başarıyla çalışmış ve `Plastic` tahmini üretmiştir. Windows Forms entegrasyonu Phase 3'te tamamlanmış; Phase 4 ve Phase 5'te gerçek UI, automated tests, publish ve CI ile doğrulanmıştır.
