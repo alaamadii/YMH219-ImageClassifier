@@ -62,4 +62,13 @@ Phase 3 manuel testinde gerçek bir görüntü başarıyla sınıflandırılmı�
 
 Phase 4 izole publish testinde uygulama `%TEMP%` working directory üzerinden açılmış ve model bağımsız biçimde bulunmuştur. Cold-start içeren UI testinde `Glass`, `%93,2` ve `789,0 ms` gözlenmiştir. Bu süre donanım, cache ve ilk model çalıştırmasına göre değişebilir.
 
+Final teslim doğrulamasında gerçek TrashNet `glass-sample.jpg` görüntüsü kullanılmıştır:
+
+- Prediction: `Glass`
+- Confidence: `%69,2`
+- Inference: `705,9 ms`
+- Dört score: Glass `%69,2`, Metal `%28,5`, Plastic `%1,4`, Paper `%0,9`
+
+Gerçek seçme ve prediction ekranları için [Final Teslim Raporu](FINAL_SUBMISSION_REPORT.md) belgesine bakın.
+
 Batch Classification ve CSV Export resmi isteğe bağlı özelliklerdir; bu sürümde bulunmaz.

@@ -109,3 +109,18 @@ Repository hygiene sonucu: tracked build artifact 0, tracked raw dataset file 0,
 - Publish framework-dependent olduğundan hedef sistemde uyumlu .NET 10 Desktop Runtime gerekir.
 - Publish boyutunun büyük bölümü TensorFlow ve native SkiaSharp runtime/PDB dosyalarıdır.
 - Batch Classification ve CSV Export optional kalmıştır ve uygulanmamıştır.
+
+## Phase 5 final evidence
+
+- Baseline Release build: 0 error, 2 `NU1900` warning
+- Baseline test: 40 passed, 0 failed, 0 skipped
+- Privacy-safe real screenshots: `app-image-selected.png`, `app-prediction-result.png`
+- Final real UI: `Glass`, `%69,2`, `705,9 ms`
+- Scores: Glass `%69,2`, Metal `%28,5`, Plastic `%1,4`, Paper `%0,9`
+- Preview sırasında temporary source image exclusive read/write ile açılabildi; file lock yoktu.
+- Clear/reset sonrası selection ve results temizlendi, Predict/Clear disabled oldu.
+- Tracked model hash önce/sonra aynı kaldı.
+- Final publish: 33 file, 337.918.619 byte
+- Valid ve missing-model startup yalnızca isolated publish kopyalarında tekrar doğrulandı.
+
+Öğrenci adı/numarası sağlanmadığı için final submission blocker olarak kalmaktadır. Classroom submission bu rapor tarafından yapılmış kabul edilmez.

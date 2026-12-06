@@ -43,9 +43,10 @@ Son teslim tarihi: **6 Aralık 2026**.
 
 ## Phase 5 — Documentation and Submission
 
-- [ ] En az iki gerçek ekran görüntüsünü repository'ye ekle
-- [ ] README ve kullanıcı rehberinin nihai teslim kontrolünü yap
+- [x] En az iki gerçek ekran görüntüsünü repository'ye ekle
+- [x] README ve kullanıcı rehberinin nihai teslim kontrolünü yap
+- [x] Final zorunlu/optional/proje kararı compliance matrix oluştur
 - [ ] Öğrenci adı ve numarasını doldur
 - [ ] Temiz clone/restore/build/test/run doğrulaması yap
-- [ ] Resmi teslim kontrol listesini tamamla
+- [x] Resmi teslim kontrol listesini teknik kanıtlarla güncelle
 - [ ] GitHub repository ve Classroom teslim bağlantısını doğrula
