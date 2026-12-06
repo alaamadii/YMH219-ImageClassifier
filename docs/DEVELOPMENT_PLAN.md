@@ -47,6 +47,6 @@ Son teslim tarihi: **6 Aralık 2026**.
 - [x] README ve kullanıcı rehberinin nihai teslim kontrolünü yap
 - [x] Final zorunlu/optional/proje kararı compliance matrix oluştur
 - [ ] Öğrenci adı ve numarasını doldur
-- [ ] Temiz clone/restore/build/test/run doğrulaması yap
+- [x] Aynı makinede temiz clone/restore/build/test/run doğrulaması yap
 - [x] Resmi teslim kontrol listesini teknik kanıtlarla güncelle
 - [ ] GitHub repository ve Classroom teslim bağlantısını doğrula

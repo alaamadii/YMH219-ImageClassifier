@@ -121,6 +121,7 @@ ImageClassifier.Tests ──────┘
 - Publish, kendi dizininden farklı working directory ile başlatıldı
 - Missing-model davranışı yalnızca disposable publish kopyasında doğrulandı
 - Repository model checksum'u doğrulama sonrasında değişmedi
+- Remote Phase 5 branch unique temporary dizine clean clone edildi: restore/build/test ve app startup başarılı
 
 ## Bilinen sınırlamalar
 

@@ -123,4 +123,34 @@ Repository hygiene sonucu: tracked build artifact 0, tracked raw dataset file 0,
 - Final publish: 33 file, 337.918.619 byte
 - Valid ve missing-model startup yalnızca isolated publish kopyalarında tekrar doğrulandı.
 
+### Clean-clone doğrulaması
+
+Remote `docs/phase5-final-submission` branch, aynı Windows makinesinde unique `%TEMP%` dizinine klonlandı.
+
+- Doğrulanan commit: `820ec13e6745cb7c46502358ea08878d4f8a989d`
+- Restore: başarılı
+- Release build: 0 warning, 0 error
+- Test: 40 passed, 0 failed, 0 skipped
+- Model: 22.772.136 byte
+- Screenshot: 2 PNG
+- App startup: başarılı; “Model hazır. Sınıflandırmak için bir görüntü seçin.”
+- App working directory: clone/publish dizininden farklı `%TEMP%`
+
+Bu sonuç clean-clone kanıtıdır; farklı fiziksel bilgisayar testi değildir.
+
+### Phase 5 final local verification
+
+Clean-clone kanıtı dokümante edildikten sonra repository root'ta exact komutlar tekrar çalıştırıldı:
+
+- `dotnet restore YMH219-ImageClassifier.sln`: başarılı; NuGet audit endpoint için `NU1900`
+- `dotnet build YMH219-ImageClassifier.sln --configuration Release`: başarılı; 2 warning, 0 error
+- `dotnet test YMH219-ImageClassifier.sln --configuration Release`: 40 passed, 0 failed, 0 skipped
+- Tracked build artifact: 0
+- Tracked raw dataset file: 0
+- Tracked ZIP model: 1
+- Absolute machine path match: 0
+- Secret pattern match: 0
+- Missing relative documentation link: 0
+- `git diff --check`: başarılı
+
 Öğrenci adı/numarası sağlanmadığı için final submission blocker olarak kalmaktadır. Classroom submission bu rapor tarafından yapılmış kabul edilmez.

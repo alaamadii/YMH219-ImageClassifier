@@ -37,7 +37,8 @@ Bir madde yalnızca uygulanıp doğrulandıktan sonra işaretlenir.
 - [x] README'nin resmi teslim başlıkları son kez kontrol edildi
 - [x] En az iki gerçek ekran görüntüsü repository'ye eklendi
 - [ ] Öğrenci adı ve numarası dolduruldu
-- [ ] Proje farklı/temiz bir bilgisayarda denendi
+- [x] Remote Phase 5 branch aynı makinede clean clone edilip restore/build/test/run doğrulandı
+- [ ] Proje fiziksel olarak farklı bir bilgisayarda denendi
 - [x] Commit geçmişi ve açık pull request'ler son kez kontrol edildi
 - [x] Repository GitHub profilinde public olarak görünür
 - [ ] GitHub profil/repository bağlantısı Classroom'a gönderildi
