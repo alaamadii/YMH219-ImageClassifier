@@ -134,8 +134,8 @@ ImageClassifier.Tests ──────┘
 
 ## Öğrenci bilgileri
 
-- Ad Soyad: `<ÖĞRENCİ_ADI_SOYADI>`
-- Öğrenci Numarası: `<ÖĞRENCİ_NUMARASI>`
+- Ad Soyad: `<ALAA MADI>`
+
 
 Bu bilgiler sağlanmadan resmi teslim tamamen hazır kabul edilmemelidir.
 
